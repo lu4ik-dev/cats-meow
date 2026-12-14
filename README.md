@@ -3,7 +3,7 @@
   <h1>Cat's Meow</h1>
   <p>Answer questions about everyday life and find the cat breed that best matches your personality.</p>
   <p><strong>100 questions · 10 personality traits · 60 illustrated breeds</strong></p>
-  <p><a href="#quick-start">Quick start</a> · <a href="#local-editor">Local editor</a> · <a href="#source-layout">Source layout</a></p>
+  <p><a href="#quick-start">Quick start</a> · <a href="https://lu4ik-dev.github.io/cats-meow">Web Site</a> · <a href="#local-editor">Local editor</a> · <a href="#source-layout">Source layout</a></p>
 </div>
 
 ## About
