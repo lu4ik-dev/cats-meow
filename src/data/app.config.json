@@ -1,0 +1,13 @@
+{
+  "dataSource": "local",
+  "remoteBaseUrl": "https://raw.githubusercontent.com/YOUR_NAME/YOUR_REPOSITORY/main/data",
+  "remoteFiles": {
+    "breeds": "breeds.json",
+    "questions": "questions.json",
+    "content": "content.json",
+    "algorithm": "algorithm.json"
+  },
+  "remoteTimeoutMs": 7000,
+  "storageKey": "cattype:v1:current-result",
+  "resultUrlMode": "hash"
+}

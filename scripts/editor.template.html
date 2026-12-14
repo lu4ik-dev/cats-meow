@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Редактор Cat's Meow</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0 auto; max-width: 1280px; padding: 22px; background: #f5f5f5; color: #181722; font: 15px/1.5 system-ui, sans-serif }
+    h1 { margin-bottom: 4px }
+    p { margin: 5px 0 15px }
+    button, input, textarea, select { font: inherit; color: inherit }
+    button, input, select { padding: 8px 11px; border-radius: 9px; border: 1px solid #777585; background: #ffffff }
+    button { cursor: pointer; font-weight: 650 }
+    button:hover, button[aria-pressed=true] { background: #ffce00 }
+    button[hidden], [hidden] { display: none !important }
+    nav, .tools, .image-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center }
+    .tools, .image-tools { margin-block: 12px }
+    #status { min-height: 26px; margin: 10px 0 }
+    .error { color: #9f0036 }
+    .workspace { display: grid; grid-template-columns: minmax(0, 250px) minmax(0, 1fr); gap: 20px }
+    .workspace.single { grid-template-columns: 1fr }
+    aside { display: grid; align-content: start; gap: 8px }
+    #items { width: 100%; height: 410px; padding: 4px }
+    #items option { padding: 3px 4px }
+    textarea { display: block; min-height: 420px; width: 100%; padding: 13px; border-radius: 10px; background: #ffffff; border: 1px solid #777585; font: 13px/1.5 Consolas, monospace; resize: vertical }
+    #preview, #library-preview { max-width: 125px; max-height: 135px; border-radius: 8px; display: block; background: #e0e0e2 }
+    #save { background: #3521bd; color: white }
+    #save:hover { background: #4e34dd }
+    .image-library { margin-top: 20px }
+    .image-library select { min-width: 180px; max-width: 100% }
+    .image-library summary { cursor: pointer }
+    @media (max-width: 650px) { .workspace { grid-template-columns: 1fr } #items { height: 150px } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Редактор Cat's Meow</h1>
+    <p>Локальная база вопросов, пород, переводов и настроек.</p>
+    <div id="folder-controls" hidden>
+      <button id="pick-folder" type="button">Открыть папку cat-types</button>
+      <p>Выбери папку <code>D:\github\cat-types</code> и разреши запись. Можно также <a href="http://127.0.0.1:4174/editor.html">открыть через npm run editor</a>.</p>
+    </div>
+    <nav id="documents" aria-label="Файлы базы"></nav>
+    <div id="status" role="status" aria-live="polite"></div>
+  </header>
+  <main>
+    <div class="tools">
+      <button id="mode" type="button" hidden>Открыть весь JSON</button>
+      <button id="save" type="button">Сохранить файл</button>
+      <button id="refresh" type="button">Обновить с диска</button>
+    </div>
+    <div id="workspace" class="workspace">
+      <aside id="records">
+        <label for="search">Поиск записи</label>
+        <input id="search" type="search" placeholder="ID или текст">
+        <label for="items">Записи файла</label>
+        <select id="items" size="12"></select>
+        <button id="add" type="button">Создать заготовку</button>
+        <button id="remove" type="button">Удалить запись</button>
+      </aside>
+      <section>
+        <label for="json" id="editor-label">JSON</label>
+        <textarea id="json" spellcheck="false" disabled></textarea>
+        <div id="images" class="image-tools" hidden>
+          <img id="preview" alt="Фото выбранной породы" hidden>
+          <label>Загрузить новое изображение
+            <input id="upload" type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/avif">
+          </label>
+          <button id="detach-image" type="button">Убрать изображение из породы</button>
+        </div>
+      </section>
+    </div>
+    <details class="image-library">
+      <summary>Файлы изображений в public/cats</summary>
+      <div class="tools">
+        <label for="image-files">Выбрать файл</label><select id="image-files"></select>
+        <button id="attach-image" type="button">Привязать к открытой породе</button>
+        <button id="delete-image" type="button">Удалить файл с диска</button>
+      </div>
+      <img id="library-preview" alt="Предпросмотр файла" hidden>
+    </details>
+  </main>
+
+  <script type="module">
+    /* EDITOR_VALIDATION */
+
+    const $ = id => document.getElementById(id)
+    const files = ['breeds', 'questions', 'content', 'algorithm', 'app.config']
+    const dimensions = ['energy', 'social', 'order', 'courage', 'dreamy', 'cool', 'foodie', 'charisma', 'curiosity', 'adaptability']
+    const state = { name: '', data: null, revision: '', persistedIds: new Set(), raw: false, index: -1, dirty: false, baseline: '' }
+    const format = value => JSON.stringify(value, null, 2)
+    const json = $('json')
+    const fileMode = location.protocol === 'file:'
+    const imageName = /^[a-z0-9][a-z0-9._-]*\.(jpg|png|webp|gif|avif)$/i
+    const previews = new WeakMap()
+    let localData
+    let localImages
+
+    function status(message, error = false) {
+      $('status').textContent = message
+      $('status').classList.toggle('error', error)
+    }
+
+    async function request(url, options) {
+      if (fileMode) return localRequest(url, options)
+      const response = await fetch(url, options)
+      const result = await response.json()
+      if (!response.ok) throw new Error(result.error)
+      return result
+    }
+
+    async function readLocalDocument(name) {
+      const handle = await localData.getFileHandle(name + '.json')
+      const text = await (await handle.getFile()).text()
+      return { handle, data: JSON.parse(text), revision: text }
+    }
+
+    async function writeLocalFile(handle, contents) {
+      const stream = await handle.createWritable()
+      try {
+        await stream.write(contents)
+        await stream.close()
+      } catch (error) {
+        await stream.abort().catch(() => {})
+        throw error
+      }
+    }
+
+    async function saveLocalDocument(name, current, data, revision) {
+      if ((await readLocalDocument(name)).revision !== revision) {
+        throw new Error('Файл изменился на диске. Обнови его и повтори сохранение.')
+      }
+      const algorithm = name === 'algorithm' ? current : await readLocalDocument('algorithm')
+      validate(name, data, algorithm.data.dimensions)
+      const text = format(data) + '\n'
+      await writeLocalFile(current.handle, text)
+      return { data, revision: text }
+    }
+
+    async function localRequest(path, { method = 'GET', body, headers = {} } = {}) {
+      if (!localData) throw new Error('Сначала открой папку cat-types.')
+      const url = new URL(path, 'http://localhost')
+      const document = url.pathname.slice('/api/data/'.length)
+      if (url.pathname.startsWith('/api/data/') && files.includes(document)) {
+        const current = await readLocalDocument(document)
+        if (method === 'GET') return current
+        const payload = JSON.parse(body)
+        return saveLocalDocument(document, current, payload.data, payload.revision)
+      }
+      if (method === 'GET') {
+        const names = []
+        for await (const entry of localImages.values()) {
+          if (entry.kind === 'file' && imageName.test(entry.name)) names.push(entry.name)
+        }
+        return names.sort()
+      }
+      if (method === 'DELETE') {
+        const name = url.searchParams.get('name')
+        if (!imageName.test(name || '')) throw new Error('Недопустимое имя файла.')
+        const { data } = await readLocalDocument('breeds')
+        const used = data.some(breed => (breed.image ?? '/cats/' + breed.id + '.webp').replace(/^\//, '') === 'cats/' + name)
+        if (used) throw new Error('Картинка используется породой. Сначала измени ссылку и сохрани breeds.json.')
+        await localImages.removeEntry(name)
+        return { removed: true }
+      }
+      const breed = url.searchParams.get('breed')
+      const extension = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/gif': 'gif', 'image/avif': 'avif' }[body?.type]
+      if (!extension || body.size > 8_000_000) throw new Error('Выбери JPEG, PNG, WebP, GIF или AVIF размером до 8 МБ.')
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(breed || '') || breed.length > 64) throw new Error('Укажи корректный ID породы.')
+      const replace = url.searchParams.has('replace')
+      const current = replace ? await readLocalDocument('breeds') : null
+      const record = current?.data.find(item => item.id === breed)
+      if (replace && (!record || current.revision !== headers['If-Match'])) {
+        throw new Error('Открой актуальную версию файла пород и повтори загрузку.')
+      }
+      const name = breed + '-' + crypto.randomUUID().slice(0, 8) + '.' + extension
+      const image = '/cats/' + name
+      try {
+        await writeLocalFile(await localImages.getFileHandle(name, { create: true }), body)
+        if (!record) return { image }
+        record.image = image
+        const { revision } = await saveLocalDocument('breeds', current, current.data, current.revision)
+        return { image, revision }
+      } catch (error) {
+        await localImages.removeEntry(name).catch(() => {})
+        throw error
+      }
+    }
+
+    function parse() {
+      try { return JSON.parse(json.value) } catch (error) {
+        throw new Error('В редакторе ошибка JSON. ' + error.message)
+      }
+    }
+
+    function attempt(action) {
+      return async event => {
+        try { await action(event) } catch (error) { status(error.message, true) }
+      }
+    }
+
+    function pending() { return state.dirty || json.value !== state.baseline }
+    function confirmDiscard() { return !pending() || confirm('В файле есть несохранённые изменения. Сбросить их?') }
+
+    function applyRecord() {
+      if (!state.raw && state.index >= 0 && json.value !== state.baseline) {
+        state.data[state.index] = parse()
+        state.baseline = json.value
+        state.dirty = true
+      }
+    }
+
+    function renderItems() {
+      const query = $('search').value.trim().toLowerCase()
+      $('items').replaceChildren()
+      state.data.forEach((entry, index) => {
+        const label = [entry?.id, entry?.name || entry?.text || ''].join(' · ')
+        if (index === state.index || JSON.stringify(entry).toLowerCase().includes(query)) {
+          $('items').add(new Option(label, index, false, index === state.index))
+        }
+      })
+      if (state.index === -1) $('items').selectedIndex = -1
+    }
+
+    async function preview(element, url) {
+      const previous = previews.get(element)
+      if (previous?.blob) URL.revokeObjectURL(previous.blob)
+      const update = {}
+      previews.set(element, update)
+      const allowed = typeof url === 'string' && /^(?:https?:\/\/|\/?cats\/)/i.test(url)
+      element.hidden = !allowed
+      if (!allowed) {
+        element.removeAttribute('src')
+        return
+      }
+      if (fileMode && /^\/?cats\//i.test(url)) {
+        const name = url.replace(/^\/?cats\//i, '')
+        try {
+          if (!imageName.test(name)) throw new Error('Неверное имя.')
+          const file = await (await localImages.getFileHandle(name)).getFile()
+          if (previews.get(element) !== update) return
+          update.blob = URL.createObjectURL(file)
+          element.src = update.blob
+        } catch {
+          if (previews.get(element) === update) element.hidden = true
+        }
+      } else element.src = url
+    }
+
+    function render() {
+      const isList = Array.isArray(state.data)
+      const listMode = isList && !state.raw
+      const record = listMode ? state.data[state.index] : undefined
+      $('records').hidden = !listMode
+      $('workspace').classList.toggle('single', !listMode)
+      $('mode').hidden = !isList
+      $('mode').textContent = state.raw ? 'Вернуться к записям' : 'Открыть весь JSON'
+      $('remove').disabled = state.index === -1
+      $('editor-label').textContent = listMode ? record?.id || 'Выбери запись' : state.name + '.json'
+      $('images').hidden = !record || state.name !== 'breeds'
+      preview($('preview'), record?.image ?? (record ? '/cats/' + record.id + '.webp' : ''))
+      json.disabled = listMode && !record
+      json.value = listMode ? record ? format(record) : '' : format(state.data)
+      state.baseline = json.value
+      if (listMode) renderItems()
+      for (const button of $('documents').children) {
+        button.setAttribute('aria-pressed', String(button.dataset.file === state.name))
+      }
+    }
+
+    async function open(name) {
+      if (!confirmDiscard()) return
+      const { data, revision } = await request('/api/data/' + name)
+      const persistedIds = new Set(Array.isArray(data) ? data.map(item => item.id) : [])
+      Object.assign(state, { name, data, revision, persistedIds, raw: false, index: Array.isArray(data) && data.length ? 0 : -1, dirty: false })
+      $('search').value = ''
+      render()
+      status('Открыт ' + name + '.json')
+    }
+
+    function nextId(prefix) {
+      let number = state.data.length + 1
+      const makeId = () => prefix + String(number).padStart(2, '0')
+      while (state.data.some(entry => entry.id === makeId())) number += 1
+      return makeId()
+    }
+
+    function newRecord() {
+      if (state.name === 'questions') {
+        return {
+          id: nextId('q'), text: '', textEn: '', category: '', categoryEn: '',
+          answers: dimensions.slice(0, 4).map((dimension, index) => ({ id: 'a' + (index + 1), text: '', textEn: '', weights: { [dimension]: 2 } })),
+        }
+      }
+      return {
+        id: nextId('breed-'), name: '', nameEn: '', latinName: '', description: '', descriptionEn: '',
+        personality: '', personalityEn: '', rarity: 'Необычная', tags: [], tagsEn: [],
+        profile: Object.fromEntries(dimensions.map(key => [key, 50])), image: '',
+      }
+    }
+
+    async function loadImages() {
+      const select = $('image-files')
+      const previous = select.value
+      const files = await request('/api/images')
+      select.replaceChildren(new Option('—', ''), ...files.map(name => new Option(name, name)))
+      if (files.includes(previous)) select.value = previous
+      preview($('library-preview'), select.value ? '/cats/' + select.value : '')
+    }
+
+    function setImage(url) {
+      if (state.name !== 'breeds' || state.raw || state.index < 0) throw new Error('Открой отдельную запись породы.')
+      applyRecord()
+      state.data[state.index].image = url
+      state.dirty = true
+      render()
+    }
+
+    for (const name of files) {
+      const button = document.createElement('button')
+      button.type = 'button'
+      button.dataset.file = name
+      button.textContent = name + '.json'
+      button.addEventListener('click', attempt(() => open(name)))
+      $('documents').append(button)
+    }
+    $('refresh').addEventListener('click', attempt(() => open(state.name)))
+    $('search').addEventListener('input', renderItems)
+    $('items').addEventListener('change', attempt(() => {
+      const next = Number($('items').value)
+      try { applyRecord() } catch (error) { $('items').value = state.index; throw error }
+      state.index = next
+      render()
+    }))
+    $('add').addEventListener('click', attempt(() => {
+      applyRecord()
+      state.index = state.data.push(newRecord()) - 1
+      state.dirty = true
+      render()
+      status('Заполни заготовку и сохрани файл.')
+      json.focus()
+    }))
+    $('remove').addEventListener('click', () => {
+      if (state.index < 0 || !confirm('Удалить запись из редактируемого файла?')) return
+      state.data.splice(state.index, 1)
+      state.index = Math.min(state.index, state.data.length - 1)
+      state.dirty = true
+      render()
+      status('Запись удалена из черновика. Сохрани файл, чтобы обновить базу.')
+    })
+    $('mode').addEventListener('click', attempt(() => {
+      if (state.raw) {
+        const next = parse()
+        if (!Array.isArray(next)) throw new Error('Для этого файла нужен массив JSON.')
+        state.dirty ||= json.value !== state.baseline
+        state.data = next
+        state.index = Math.min(Math.max(0, state.index), next.length - 1)
+      } else applyRecord()
+      state.raw = !state.raw
+      render()
+    }))
+    $('save').addEventListener('click', attempt(async () => {
+      if (!state.name || $('save').disabled) return
+      applyRecord()
+      const data = state.raw || !Array.isArray(state.data) ? parse() : state.data
+      const originalName = state.name
+      const originalText = json.value
+      $('save').disabled = true
+      try {
+        const next = await request('/api/data/' + originalName, {
+          method: 'PUT', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ data, revision: state.revision }),
+        })
+        if (state.name === originalName) {
+          state.revision = next.revision
+          state.persistedIds = new Set(Array.isArray(next.data) ? next.data.map(item => item.id) : [])
+          if (json.value === originalText) {
+            state.data = next.data
+            state.dirty = false
+            render()
+          }
+        }
+        status(originalName + '.json сохранён.')
+      } finally { $('save').disabled = false }
+    }))
+    $('upload').addEventListener('change', attempt(async () => {
+      const file = $('upload').files[0]
+      if (!file) return
+      const locks = [...$('documents').children, $('mode'), $('add'), $('remove'),
+        $('items'), $('refresh'), $('save'), $('attach-image'), $('detach-image'), $('delete-image'), json, $('upload')]
+      const previous = locks.map(control => control.disabled)
+      locks.forEach(control => { control.disabled = true })
+      try {
+        applyRecord()
+        const record = state.data[state.index]
+        if (state.data.filter(item => item.id === record.id).length !== 1) throw new Error('В файле уже есть порода с таким ID.')
+        const replace = state.persistedIds.has(record.id)
+        const url = '/api/images?breed=' + encodeURIComponent(record.id) + (replace ? '&replace' : '')
+        const { image, revision } = await request(url, {
+          method: 'POST', body: file, headers: replace ? { 'If-Match': state.revision } : {},
+        })
+        if (revision) state.revision = revision
+        else state.dirty = true
+        record.image = image
+        await loadImages()
+        status(revision ? 'Изображение породы заменено.' : 'Изображение загружено. Сохрани новую породу, чтобы применить его.')
+      } finally {
+        locks.forEach((control, index) => { control.disabled = previous[index] })
+        $('upload').value = ''
+        if (json.value === state.baseline) render()
+      }
+    }))
+    $('detach-image').addEventListener('click', attempt(() => setImage('')))
+    $('image-files').addEventListener('change', () => {
+      const name = $('image-files').value
+      preview($('library-preview'), name ? '/cats/' + name : '')
+    })
+    $('attach-image').addEventListener('click', attempt(() => {
+      const name = $('image-files').value
+      if (name) setImage('/cats/' + name)
+    }))
+    $('delete-image').addEventListener('click', attempt(async () => {
+      const name = $('image-files').value
+      if (!name || !confirm('Удалить ' + name + ' с диска?')) return
+      await request('/api/images?name=' + encodeURIComponent(name), { method: 'DELETE' })
+      await loadImages()
+      status('Файл удалён.')
+    }))
+    window.addEventListener('beforeunload', event => { if (pending()) event.preventDefault() })
+
+    if (fileMode) {
+      $('folder-controls').hidden = false
+      $('workspace').hidden = true
+      $('pick-folder').addEventListener('click', attempt(async () => {
+        if (!window.showDirectoryPicker) throw new Error('Выбор папки доступен в Chrome и Edge. Можно открыть редактор через npm run editor.')
+        if (!confirmDiscard()) return
+        let folder
+        try { folder = await window.showDirectoryPicker({ id: 'cat-type-project', mode: 'readwrite' }) }
+        catch (error) { if (error.name === 'AbortError') return; throw error }
+        try {
+          const data = await (await folder.getDirectoryHandle('src')).getDirectoryHandle('data')
+          await data.getFileHandle('breeds.json')
+          const pictures = await (await folder.getDirectoryHandle('public')).getDirectoryHandle('cats')
+          localData = data
+          localImages = pictures
+        } catch {
+          throw new Error('В выбранной папке нужны src/data/breeds.json и public/cats. Выбери папку cat-types.')
+        }
+        state.dirty = false
+        state.baseline = json.value
+        await open('breeds')
+        $('workspace').hidden = false
+        $('pick-folder').textContent = 'Папка открыта: ' + folder.name
+        await loadImages()
+      }))
+    } else {
+      await attempt(() => open('breeds'))()
+      await attempt(loadImages)()
+    }
+  </script>
+</body>
+</html>

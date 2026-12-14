@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "abyssinian",
+    "name": "Абиссинская",
+    "nameEn": "Abyssinian",
+    "latinName": "Abyssinian",
+    "description": "У абиссинки стройное мускулистое тело, крупные уши и короткая шерсть с тикингом. Отдельные волоски меняют оттенок по длине, поэтому окрас выглядит живым даже без полос.\n\nКлин головы мягко округлён, а большие уши широко раскрыты у основания. Крупные миндалевидные глаза обведены тёмной линией. Тёплый румяный тон на портрете — один из вариантов окраса, и при другом оттенке шерсти тикинг остаётся главным ориентиром.",
+    "personality": "Она первой проверяет пустую коробку и любит следить за домашними делами с высоты. Чаще зовёт человека поиграть, чем укладывается ему на колени.\n\nДома ей подходят игры, в которых цель перемещается и можно выбрать собственный маршрут. Открытая дверца шкафа или новая полка часто вызывают больше интереса, чем лежащая на полу игрушка. С человеком абиссинка нередко общается в движении, следуя за ним из комнаты в комнату.",
+    "traits": "Энергичная, общительная и очень любознательная кошка.",
+    "rarity": "Частая",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Энергичная",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 80,
+      "social": 93,
+      "order": 83,
+      "courage": 56,
+      "dreamy": 53,
+      "cool": 42,
+      "foodie": 38,
+      "charisma": 94,
+      "curiosity": 96,
+      "adaptability": 83
+    },
+    "image": "/cats/abyssinian.webp",
+    "imageIndex": 1,
+    "fact": "Abyssinian — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "Abyssinians have lean, muscular bodies, large ears, and short, ticked fur. Individual hairs carry several bands of color, giving the coat depth without stripes.\n\nThe gently rounded wedge of the head is framed by large ears that open wide at the base. Dark lines frame the almond-shaped eyes. The ruddy shade in the illustration is one coat option, with ticking remaining the most useful clue in other colors.",
+    "personalityEn": "An Aby is often first into an open box and likes to inspect household goings-on from above. Interactive play usually beats sitting in a lap.\n\nGames with a moving target and more than one route hold her attention. An open cupboard or a newly accessible shelf can be more tempting than a toy lying on the floor. She often keeps people company by following them from room to room.",
+    "tagsEn": [
+      "Energetic",
+      "Companion"
+    ]
+  },
+  {
+    "id": "american-shorthair",
+    "name": "Американская короткошёрстная",
+    "nameEn": "American Shorthair",
+    "latinName": "American Shorthair",
+    "description": "Плотное тело, округлые лапы и густая короткая шерсть придают ей крепкий вид. Самый узнаваемый вариант окраса — серебристый с широкими тёмными мраморными завитками.\n\nОбрати внимание на широкую грудь и заметные щёки, особенно у взрослых котов. У классического табби линии не идут ровными рядами: на боку они закручиваются в крупный рисунок, который хорошо виден при повороте корпуса.",
+    "personality": "Она охотно поиграет с удочкой, а потом найдёт собственное место для сна. Общается с семьёй в удобном для неё темпе.\n\nОна может внимательно следить за движением игрушки, долго не сходя с места, а затем сделать короткий точный бросок. В обыденной жизни часто выбирает спокойное соседство с человеком, пока тот занят своим делом.",
+    "traits": "Спокойная, адаптивная и дружелюбная.",
+    "rarity": "Необычная",
+    "habitat": "Активная среда",
+    "tags": [
+      "Спокойная",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 29,
+      "social": 28,
+      "order": 36,
+      "courage": 52,
+      "dreamy": 54,
+      "cool": 89,
+      "foodie": 28,
+      "charisma": 50,
+      "curiosity": 70,
+      "adaptability": 88
+    },
+    "image": "/cats/american-shorthair.webp",
+    "imageIndex": 2,
+    "fact": "American Shorthair — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "A sturdy body, round paws, and dense short fur give this breed a solid build. The silver classic tabby, with broad dark swirls, is an especially recognizable look.\n\nLook for the broad chest and full cheeks, especially on adult males. A classic tabby’s side markings curve into large swirls that show up clearly as the cat turns, unlike the straighter lines of other tabby patterns.",
+    "personalityEn": "She’ll happily chase a wand toy and then find a nap spot of her own. She spends time with the family at her own pace.\n\nShe can watch a toy for a long time before making a short, well-timed pounce. During ordinary household activity she often settles near a person who’s busy with something else.",
+    "tagsEn": [
+      "Calm",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "american-curl",
+    "name": "Американский кёрл",
+    "nameEn": "American Curl",
+    "latinName": "American Curl",
+    "description": "Главная примета кёрла — уши, кончики которых изгибаются назад плавной дугой. У породы есть и короткошёрстная, и полудлинношёрстная разновидность.\n\nЗа линией ушей легко пропустить другие приметы: прямоугольное тело умеренного размера, большие глаза и сравнительно лёгкий силуэт. Изгиб читается лучше всего в три четверти или сбоку.",
+    "personality": "Кёрл часто сохраняет интерес к играм во взрослом возрасте. Он любит встречать домашних и спокойно наблюдать за ними с ближайшего подлокотника.\n\nЧасто первым делом проверяет сумку, принесённую с улицы, и с интересом смотрит, как человек достаёт вещи. Любит занятия короткими подходами: немного поиграть, уйти посмотреть в окно и вернуться за второй попыткой.",
+    "traits": "Игривый, контактный и деликатный.",
+    "rarity": "Редкая",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Игривый",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 94,
+      "social": 78,
+      "order": 53,
+      "courage": 82,
+      "dreamy": 60,
+      "cool": 25,
+      "foodie": 45,
+      "charisma": 79,
+      "curiosity": 82,
+      "adaptability": 87
+    },
+    "image": "/cats/american-curl.webp",
+    "imageIndex": 3,
+    "fact": "American Curl — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Curl’s ear tips sweep backward in a gentle arc. The breed comes in both shorthair and semi-longhair varieties.\n\nThe ears can distract from the other clues: a moderately rectangular body, large eyes, and a comparatively light outline. A side or three-quarter view gives the clearest look at the curl.",
+    "personalityEn": "Curls often keep their enthusiasm for play well into adulthood. They like to greet their people and watch the household from the nearest armrest.\n\nA bag brought in from outside may attract her before anything else does. She often prefers short bouts of activity: play for a while, go to the window, and return for another round.",
+    "tagsEn": [
+      "Playful",
+      "Refined"
+    ]
+  },
+  {
+    "id": "bengal",
+    "name": "Бенгальская",
+    "nameEn": "Bengal",
+    "latinName": "Bengal",
+    "description": "Бенгал — сильная короткошёрстная кошка с длинным телом и выразительным рисунком. На золотистом или светлом фоне видны розетки, отдельные пятна либо мраморные разводы.\n\nРозетку можно отличить от простого пятна по более тёмной кайме и светлой середине. Крепкие плечи и длинный корпус хорошо заметны, когда бенгал крадётся или готовится прыгнуть. Выразительность рисунка сильно зависит от освещения.",
+    "personality": "Её занимают движение, поиски и задачи с добычей. Бенгал легко превращает полку, коробку или кран с водой в очередное приключение.\n\nЕму подходят занятия, в которых за коротким рывком следует новый поиск. Особенно интересно, если игрушку можно сперва высмотреть, затем догнать и наконец поймать. После игры бенгал может сопровождать домашних в их делах, тщательно проверяя места, до которых добрался человек.",
+    "traits": "Активная, умная и любопытная.",
+    "rarity": "Частая",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Активная",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 68,
+      "social": 60,
+      "order": 44,
+      "courage": 52,
+      "dreamy": 68,
+      "cool": 38,
+      "foodie": 36,
+      "charisma": 73,
+      "curiosity": 98,
+      "adaptability": 72
+    },
+    "image": "/cats/bengal.webp",
+    "imageIndex": 4,
+    "fact": "Bengal — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "Bengals are strong, long-bodied shorthairs with striking coats. Golden or lighter backgrounds can carry rosettes, distinct spots, or marbled swirls.\n\nA rosette differs from a solid spot by its darker border and lighter center. Strong shoulders and a long body stand out when the cat stalks or prepares to jump. The contrast in the pattern can look quite different as the light changes.",
+    "personalityEn": "Movement, searching, and games of pursuit keep a Bengal engaged. A shelf, a box, or a running tap can quickly become the next adventure.\n\nActivities that alternate between pursuit and searching tend to suit a Bengal. A toy is especially interesting when it can be spotted, chased, and finally caught. After play, he may follow the household around and inspect the places people have just visited.",
+    "tagsEn": [
+      "Active",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "birman",
+    "name": "Бирманская",
+    "nameEn": "Birman",
+    "latinName": "Birman",
+    "description": "У бирманской кошки шелковистая полудлинная шерсть, насыщенные голубые глаза и тёмные пойнты. Белые «перчатки» на всех четырёх лапах подчёркивают контраст.\n\nВзгляд прежде всего притягивают глаза, но для узнавания полезно также посмотреть на лапы. Белые участки лежат только у концов лап и хорошо отделяются от пойнтов. Светлая шерсть на туловище кажется мягче рядом с тёмной маской.",
+    "personality": "Бирма охотно остаётся рядом, когда дома спокойно разговаривают или читают. Она может сама позвать к игре, а после снова устроиться неподалёку.\n\nБирма часто располагается так, чтобы слышать знакомые голоса и видеть, кто входит в комнату. Ей обычно нравятся тихие игры на близком расстоянии и короткие визиты к человеку в течение дня.",
+    "traits": "Ласковая, спокойная и общительная.",
+    "rarity": "Необычная",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Ласковая",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 37,
+      "social": 70,
+      "order": 69,
+      "courage": 58,
+      "dreamy": 30,
+      "cool": 83,
+      "foodie": 93,
+      "charisma": 40,
+      "curiosity": 63,
+      "adaptability": 81
+    },
+    "image": "/cats/birman.webp",
+    "imageIndex": 5,
+    "fact": "Birman — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Birman has a silky semi-long coat, rich blue eyes, and dark points. White gloves on all four paws stand out against the darker markings.\n\nThe eyes draw attention first, but the feet are a useful identifying detail. The white markings sit at the ends of the paws and contrast with the points. Light body fur looks especially soft beside the dark mask.",
+    "personalityEn": "A Birman is happy to keep you company while you talk or read. She may ask for a game, then settle back down nearby.\n\nA Birman often settles where she can hear familiar voices and see who comes into the room. Gentle games nearby and short visits with people throughout the day usually suit her well.",
+    "tagsEn": [
+      "Affectionate",
+      "Companion"
+    ]
+  },
+  {
+    "id": "bombay",
+    "name": "Бомбейская",
+    "nameEn": "Bombay",
+    "latinName": "Bombay",
+    "description": "У бомбея гладкая, блестящая, угольно-чёрная шерсть по всему телу. Круглая голова и медные или золотые глаза делают его похожим на маленькую пантеру.\n\nОднородный чёрный окрас лучше всего виден на загривке и боках, где короткая шерсть ловит свет. Глаза и округлые щёки остаются выразительными даже в силуэте, когда на теле почти не видно деталей.",
+    "personality": "Ему важно быть там, где находятся люди. Бомбей охотно встречает гостей и быстро занимает место рядом с тем, кто сел на диван.\n\nОн может обходить комнату вслед за человеком и устраиваться рядом, как только тот останавливается. Простые игры ему быстро становятся интереснее, если в них есть ответ человека, например если игрушку снова отправляют в путь.",
+    "traits": "Общительная, уверенная и игривая.",
+    "rarity": "Редкая",
+    "habitat": "Активная среда",
+    "tags": [
+      "Общительная",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 73,
+      "social": 35,
+      "order": 95,
+      "courage": 62,
+      "dreamy": 71,
+      "cool": 49,
+      "foodie": 33,
+      "charisma": 30,
+      "curiosity": 82,
+      "adaptability": 85
+    },
+    "image": "/cats/bombay.webp",
+    "imageIndex": 6,
+    "fact": "Bombay — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "A Bombay wears a sleek, glossy coat that is jet black all over. A round head and copper or gold eyes give the impression of a miniature panther.\n\nThe even black coat is easiest to see on the shoulders and flanks, where short fur catches the light. The eyes and round cheeks stand out even when low light hides detail in the body.",
+    "personalityEn": "A Bombay likes to be wherever the people are. He’ll often investigate a visitor, then claim the seat beside whoever settles on the couch.\n\nA Bombay may follow you around a room and settle nearby the minute you stop. A simple game gains interest when a person responds, for example by sending the toy skittering away again.",
+    "tagsEn": [
+      "Sociable",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "british-shorthair",
+    "name": "Британская короткошёрстная",
+    "nameEn": "British Shorthair",
+    "latinName": "British Shorthair",
+    "description": "Британская короткошёрстная узнаётся по круглой голове, полным щекам и густой плюшевой шерсти. В классическом голубом окрасе особенно выделяются медные глаза.\n\nКороткая широкая шея, массивные плечи и толстоватый хвост продолжают округлые линии головы. Плюшевый эффект заметнее на груди, где плотные волоски держат форму. Голубая шерсть знаменита, но эта форма головы хорошо читается и у британцев других окрасов.",
+    "personality": "Британка ценит предсказуемый распорядок и компанию на соседней подушке. Короткая охота за игрушкой легко сменяется долгим отдыхом в тишине.\n\nОбычно ей достаточно спокойно присутствовать рядом, наблюдая, как меняется обстановка. После нескольких удачных прыжков за игрушкой может переключиться на окно или уйти отдыхать. Часто сама определяет, сколько длится визит к человеку.",
+    "traits": "Уравновешенная, самостоятельная и терпеливая.",
+    "rarity": "Частая",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Уравновешенная",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 54,
+      "social": 95,
+      "order": 35,
+      "courage": 54,
+      "dreamy": 37,
+      "cool": 73,
+      "foodie": 60,
+      "charisma": 83,
+      "curiosity": 52,
+      "adaptability": 68
+    },
+    "image": "/cats/british-shorthair.webp",
+    "imageIndex": 7,
+    "fact": "British Shorthair — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "Full cheeks, a round head, and dense plush fur are hallmarks of the British Shorthair. Copper eyes stand out especially well against a classic blue coat.\n\nA broad short neck, substantial shoulders, and thick tail carry on the rounded lines of the head. The chest shows off the dense plush coat especially well. Blue is the familiar color, and the same head shape is recognizable in other colors too.",
+    "personalityEn": "A British Shorthair tends to appreciate a familiar routine and company on the next cushion. A short toy hunt can easily give way to a long, quiet nap.\n\nShe’s often content to watch what’s happening from nearby. After a few good jumps at a toy, she may switch her attention to the window or leave for a nap. She often chooses how long a visit lasts.",
+    "tagsEn": [
+      "Even-tempered",
+      "Refined"
+    ]
+  },
+  {
+    "id": "burmese",
+    "name": "Бурманская",
+    "nameEn": "Burmese",
+    "latinName": "Burmese",
+    "description": "Бурманская кошка компактна и мускулиста, с короткой шерстью и большими золотистыми глазами. Классический соболиный окрас — тёплый, насыщенный коричневый.\n\nТонкая шерсть лежит близко к телу и подчёркивает движение, поэтому даже сидящая бурма выглядит собранно. В соболином окрасе переходы между мордочкой и корпусом мягче, чем резкий контраст тёмных пойнтов на светлой шерсти сиамской кошки.",
+    "personality": "Ей нравится участвовать в повседневных занятиях семьи, от сборов на работу до отдыха вечером. Она нередко сама ищет руки или возвращает хозяину игрушку.\n\nСтоит кому-то сесть, как бурма нередко приходит проверить, найдётся ли рядом место. Бытовые мелочи вроде складывания белья способны стать совместным занятием. Игры с обменом ролями, когда человек прячет игрушку, а кошка её ищет, удерживают интерес.",
+    "traits": "Социальная, энергичная и ласковая.",
+    "rarity": "Необычная",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Социальная",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 95,
+      "social": 45,
+      "order": 72,
+      "courage": 70,
+      "dreamy": 51,
+      "cool": 59,
+      "foodie": 34,
+      "charisma": 46,
+      "curiosity": 85,
+      "adaptability": 89
+    },
+    "image": "/cats/burmese.webp",
+    "imageIndex": 8,
+    "fact": "Burmese — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Burmese is compact and muscular, with a short coat and large golden eyes. The classic sable color is a rich, warm brown.\n\nThe fine coat lies close and follows each movement, giving a Burmese a compact look even at rest. In sable coats, the face and body blend more gently than the dark points and light body of a Siamese.",
+    "personalityEn": "A Burmese likes being part of the family’s day, from getting ready in the morning to winding down at night. She’ll often ask to be held or bring a toy back for another round.\n\nWhen someone sits down, a Burmese may check whether there’s a spot beside them. Even folding laundry can become a shared activity. Games where someone hides a toy for her to find can keep her involved.",
+    "tagsEn": [
+      "Sociable",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "burmilla",
+    "name": "Бурмилла",
+    "nameEn": "Burmilla",
+    "latinName": "Burmilla",
+    "description": "Светлая шерсть бурмиллы покрыта тёмным типпингом: окрашены в основном кончики волосков. Тёмная обводка подчёркивает крупные глаза, чаще зеленоватых оттенков.\n\nНа спине тёмные кончики волосков обычно заметнее, а снизу шерсть выглядит светлее. Издали тело кажется почти белым или серебристым, и лишь при движении становятся видны переходы оттенков. Контур глаз хорошо различим на светлой мордочке.",
+    "personality": "Бурмилла легко переключается между лаской и самостоятельной игрой. В новой комнате она обычно осматривает всё вокруг, прежде чем подойти знакомиться.\n\nОна способна начать игру сама и так же самостоятельно уйти отдыхать. Любопытство чаще проявляется мягко: сначала посмотреть из дверного проёма, затем подойти и обнюхать незнакомый предмет.",
+    "traits": "Дружелюбная, игривая и нежная.",
+    "rarity": "Редкая",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Дружелюбная",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 56,
+      "social": 45,
+      "order": 77,
+      "courage": 73,
+      "dreamy": 59,
+      "cool": 53,
+      "foodie": 66,
+      "charisma": 32,
+      "curiosity": 79,
+      "adaptability": 82
+    },
+    "image": "/cats/burmilla.webp",
+    "imageIndex": 9,
+    "fact": "Burmilla — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "Dark tipping on the ends of the hairs gives the Burmilla’s light coat its delicate shading. Dark rims accent the large eyes, which often have a green cast.\n\nDark hair tips tend to show more along the back, with lighter fur underneath. From a distance the coat can look almost white or silver, with the shading revealing itself in motion. Dark eye rims stand out against the pale face.",
+    "personalityEn": "A Burmilla moves easily between affection and independent play. In a new room she’ll often look around before coming over to say hello.\n\nShe may start a game herself and later leave to rest on her own. Curiosity often shows up gently: a look from the doorway first, followed by a closer sniff.",
+    "tagsEn": [
+      "Friendly",
+      "Companion"
+    ]
+  },
+  {
+    "id": "chartreux",
+    "name": "Шартрез",
+    "nameEn": "Chartreux",
+    "latinName": "Chartreux",
+    "description": "У шартреза плотная серо-голубая шерсть, широкая грудь и глаза от золотых до медных. Форма мордочки придаёт ему лёгкое, почти улыбающееся выражение.\n\nУ шартреза плотный корпус сочетается с более тонкими лапами, относительно которых туловище кажется особенно крепким. При рассеянном свете шерсть выглядит матовой, а при боковом лучше видна её густая фактура.",
+    "personality": "Шартрез предпочитает общаться негромко и охотно держится рядом, не прерывая домашних дел. В игре он терпеливо ждёт момента, чтобы поймать движущуюся игрушку.\n\nПри появлении гостя шартрез может занять место, откуда удобно следить за разговором. В короткой игре ему нравится возможность выждать момент, но после удачного прыжка он часто просто устраивается рядом.",
+    "traits": "Спокойная, умная и преданная.",
+    "rarity": "Частая",
+    "habitat": "Активная среда",
+    "tags": [
+      "Спокойная",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 29,
+      "social": 65,
+      "order": 76,
+      "courage": 59,
+      "dreamy": 33,
+      "cool": 52,
+      "foodie": 65,
+      "charisma": 52,
+      "curiosity": 66,
+      "adaptability": 75
+    },
+    "image": "/cats/chartreux.webp",
+    "imageIndex": 10,
+    "fact": "Chartreux — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Chartreux has dense blue-gray fur, a broad chest, and gold-to-copper eyes. The shape of its muzzle gives it a gently smiling expression.\n\nA substantial body sits on comparatively fine legs, making the torso look especially solid. The coat can appear matte in diffuse light, while side lighting shows off its dense texture.",
+    "personalityEn": "A Chartreux usually keeps his company quiet, staying close while you get on with your day. At play he can wait patiently for the right moment to pounce.\n\nWhen a visitor comes in, a Chartreux may choose a position that lets him watch the conversation. A short game gives him time to wait for the right move, after which he’ll often settle nearby.",
+    "tagsEn": [
+      "Calm",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "cornish-rex",
+    "name": "Корниш-рекс",
+    "nameEn": "Cornish Rex",
+    "latinName": "Cornish Rex",
+    "description": "У корниш-рекса длинные ноги, изогнутая спина, большие уши и мягкая шерсть, лежащая мелкими волнами. Лёгкий силуэт хорошо заметен в движении.\n\nМелкая волна идёт вдоль корпуса и особенно заметна, если смотреть на кошку сбоку. В стойке хорошо видны глубокая грудь, подтянутый живот и длинные конечности, которые создают лёгкий, почти гончий силуэт.",
+    "personality": "Корниш часто носится по дому быстрыми кругами и с удовольствием учит игровые трюки. После активной игры он охотно ищет тепло рядом с человеком.\n\nЕго удобно заинтересовать цепочкой коротких заданий, где каждый раз меняется направление или появляется новая цель. После оживлённой игры он охотно возвращается к знакомому человеку и выбирает место в тепле.",
+    "traits": "Очень активная, контактная и игривая.",
+    "rarity": "Необычная",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Очень активная",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 88,
+      "social": 75,
+      "order": 83,
+      "courage": 43,
+      "dreamy": 58,
+      "cool": 42,
+      "foodie": 56,
+      "charisma": 93,
+      "curiosity": 94,
+      "adaptability": 88
+    },
+    "image": "/cats/cornish-rex.webp",
+    "imageIndex": 11,
+    "fact": "Cornish Rex — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "Long legs, an arched back, large ears, and fine ripples of fur give the Cornish Rex its distinctive look. The breed’s light build is especially striking in motion.\n\nFine ripples follow the body and are especially visible in profile. The deep chest, tucked-up belly, and long limbs create an almost houndlike outline when he stands.",
+    "personalityEn": "A Cornish Rex often races around the house and enjoys learning tricks. After a burst of play, a warm place next to a person is hard to resist.\n\nA series of short challenges with changing directions or targets can keep him engaged. After lively play a Cornish Rex often returns to a familiar person and claims a warm spot.",
+    "tagsEn": [
+      "Very active",
+      "Refined"
+    ]
+  },
+  {
+    "id": "devon-rex",
+    "name": "Девон-рекс",
+    "nameEn": "Devon Rex",
+    "latinName": "Devon Rex",
+    "description": "Мордочку девона отличают широкие скулы, огромные низко поставленные уши и короткая кудрявая шерсть. Усы тоже могут загибаться и выглядеть необычно короткими.\n\nВзгляд кажется особенно открытым из-за крупных глаз и широкого промежутка между ушами. Кудри на теле могут лежать по-разному, поэтому узнаваемый контур мордочки и ушей иногда заметнее, чем текстура шерсти.",
+    "personality": "Он любит устраиваться поближе к людям, иногда прямо на плече. Новые звуки, сумки и даже домашние дела быстро пробуждают его любопытство.\n\nДевон нередко наблюдает за домашними с уровня плеча или спинки дивана. Если меняется занятие человека, кошка легко переключается вслед за ним, успевая проверить новые звуки и запахи.",
+    "traits": "Любознательная, озорная и общительная.",
+    "rarity": "Редкая",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Любознательная",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 58,
+      "social": 79,
+      "order": 76,
+      "courage": 71,
+      "dreamy": 53,
+      "cool": 42,
+      "foodie": 90,
+      "charisma": 88,
+      "curiosity": 96,
+      "adaptability": 88
+    },
+    "image": "/cats/devon-rex.webp",
+    "imageIndex": 12,
+    "fact": "Devon Rex — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Devon’s broad cheekbones, huge low-set ears, and short curly coat create a pixie-like face. Its whiskers may curl, too, and can look unusually short.\n\nLarge eyes and the wide space between the ears give the face an open expression. Curl coverage varies, so the outline of the face and ears can be more useful to spot than coat texture.",
+    "personalityEn": "A Devon likes to perch close to its people, sometimes right on a shoulder. A new sound, a bag, or an ordinary chore can spark immediate curiosity.\n\nA Devon often keeps watch from shoulder height or the back of the sofa. If a person switches activities, she may tag along and investigate the new sounds and smells.",
+    "tagsEn": [
+      "Curious",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "egyptian-mau",
+    "name": "Египетская мау",
+    "nameEn": "Egyptian Mau",
+    "latinName": "Egyptian Mau",
+    "description": "У египетской мау естественные пятна на короткой шерсти, выразительный рисунок на лбу и миндалевидные глаза. Задние лапы слегка длиннее передних, что подчёркивает её атлетичность.\n\nХорошо видно, как полосы на голове и конечностях переходят в пятна на туловище. Пятна имеют разный размер и форму, а линии в уголках глаз подчёркивают внимательное выражение.",
+    "personality": "Мау внимательно наблюдает за незнакомцами, а с близкими бывает очень оживлённой. Она особенно вовлекается в подвижные игры, где можно караулить и резко стартовать.\n\nЗнакомую игру мау может начинать с долгого наблюдения, после которого следует очень быстрый бросок. При изменениях дома ей полезно иметь привычную точку обзора, откуда она сможет постепенно всё проверить.",
+    "traits": "Быстрая, наблюдательная и преданная.",
+    "rarity": "Частая",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Быстрая",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 36,
+      "social": 87,
+      "order": 39,
+      "courage": 44,
+      "dreamy": 45,
+      "cool": 79,
+      "foodie": 33,
+      "charisma": 74,
+      "curiosity": 86,
+      "adaptability": 61
+    },
+    "image": "/cats/egyptian-mau.webp",
+    "imageIndex": 13,
+    "fact": "Egyptian Mau — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Egyptian Mau has natural spots, distinct forehead markings, and almond-shaped eyes. Slightly longer hind legs accent its athletic build.\n\nBands on the head and limbs give way to spots across the body. The spots vary in shape and size, and narrow lines beside the eyes make the face look particularly alert.",
+    "personalityEn": "A Mau may watch strangers from a distance and turn lively around familiar people. Games that let her stalk and then sprint tend to hold her attention.\n\nA Mau may spend a long time watching before making a very quick dash in a familiar game. When something changes at home, a known vantage point lets her investigate at a comfortable pace.",
+    "tagsEn": [
+      "Quick",
+      "Companion"
+    ]
+  },
+  {
+    "id": "european-shorthair",
+    "name": "Европейская короткошёрстная",
+    "nameEn": "European Shorthair",
+    "latinName": "European Shorthair",
+    "description": "Европейская короткошёрстная сохраняет естественный облик домашних кошек региона. Крепкое тело, округлые глаза и короткая шерсть сочетаются с разнообразными окрасами.\n\nВнешность этой породы хорошо показывает разнообразие обычного кошачьего силуэта. У однотонной кошки яснее видны пропорции корпуса, а у табби заметнее полосы на ногах и изгибы рисунка на боку.",
+    "personality": "Она способна занять себя, а к людям подходит за общением в собственном ритме. Подвижная игрушка быстро пробуждает её охотничий интерес.\n\nМожет долго следить за движением за окном, а в следующую минуту прийти к человеку. Часто чередует самостоятельные занятия с короткими периодами общения, особенно хорошо откликаясь на знакомую игрушку.",
+    "traits": "Самостоятельная, спокойная и адаптивная.",
+    "rarity": "Необычная",
+    "habitat": "Активная среда",
+    "tags": [
+      "Самостоятельная",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 84,
+      "social": 92,
+      "order": 57,
+      "courage": 95,
+      "dreamy": 26,
+      "cool": 39,
+      "foodie": 93,
+      "charisma": 59,
+      "curiosity": 76,
+      "adaptability": 82
+    },
+    "image": "/cats/european-shorthair.webp",
+    "imageIndex": 14,
+    "fact": "European Shorthair — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The European Shorthair keeps the natural look of the region’s domestic cats. A sturdy build, round eyes, and short fur come in a range of colors.\n\nThe breed shows how varied a familiar domestic-cat silhouette can be. Solid coats make the body proportions easier to see, while tabbies draw attention to leg stripes and the arcs of the side pattern.",
+    "personalityEn": "This cat can entertain herself and seek people out on her own schedule. A moving toy quickly brings out her hunting instincts.\n\nShe may spend a long while watching the window and then come over for company. Independent activity often alternates with short visits, and a familiar toy is a reliable invitation.",
+    "tagsEn": [
+      "Independent",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "exotic-shorthair",
+    "name": "Экзотическая короткошёрстная",
+    "nameEn": "Exotic Shorthair",
+    "latinName": "Exotic Shorthair",
+    "description": "Экзот унаследовал от персидской кошки круглую голову, короткую мордочку и крупные глаза. Плотная короткая шерсть добавляет мягкий плюшевый объём.\n\nВыражение мордочки задают близко расположенный короткий нос и большие круглые глаза. Шерсть средней для короткошёрстной кошки длины приподнята густым подшёрстком, поэтому силуэт выглядит объёмным без длинного воротника.",
+    "personality": "Экзот часто проводит вечер рядом с человеком и предпочитает мягкую игру с короткими погонями. После он охотно возвращается на любимую подушку.\n\nЭкзот легко замечает, когда человек возвращается на любимое место, и может подойти посидеть рядом. Ему часто удобнее короткая игра с паузами, в которой игрушка возвращается к нему вместо долгого преследования.",
+    "traits": "Нежная, тихая и ласковая.",
+    "rarity": "Редкая",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Нежная",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 94,
+      "social": 39,
+      "order": 62,
+      "courage": 80,
+      "dreamy": 45,
+      "cool": 83,
+      "foodie": 25,
+      "charisma": 58,
+      "curiosity": 56,
+      "adaptability": 75
+    },
+    "image": "/cats/exotic-shorthair.webp",
+    "imageIndex": 15,
+    "fact": "Exotic Shorthair — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Exotic shares the Persian’s round head, short muzzle, and large eyes. Its dense short coat adds a soft, plush silhouette.\n\nA short nose set close to large round eyes gives the face its expression. Dense undercoat lifts the fur, adding volume to the silhouette without the long ruff of a Persian.",
+    "personalityEn": "An Exotic often spends evenings close to a person and enjoys gentle games with short bursts of chasing. Afterwards she’s happy to return to a favorite cushion.\n\nAn Exotic may come over as soon as someone settles into a favorite seat. Short play with pauses often works well, especially when the toy comes back to her between chases.",
+    "tagsEn": [
+      "Gentle",
+      "Refined"
+    ]
+  },
+  {
+    "id": "havana-brown",
+    "name": "Гавана браун",
+    "nameEn": "Havana Brown",
+    "latinName": "Havana Brown",
+    "description": "Гавана браун выделяется насыщенной шоколадной шерстью, зелёными глазами и вытянутой мордочкой с выраженными подушечками усов. Даже усы обычно имеют коричневый оттенок.\n\nВ профиль особенно заметен переход от удлинённой головы к широкой, словно обрезанной мордочке. Тёплый каштановый оттенок меняет глубину на свету, оставляя зелёные глаза самым сильным цветовым акцентом.",
+    "personality": "Она осторожно проверяет интересные предметы лапой и любит участвовать в тихих домашних занятиях. Когда осваивается, охотно предлагает поиграть.\n\nНовую игрушку гавана может сперва ощупать лапой и лишь затем начать гоняться за ней. Часто предпочитает одного внимательного собеседника шумной компании и охотно повторяет игру, где можно взаимодействовать с человеком.",
+    "traits": "Умная, социальная и любознательная.",
+    "rarity": "Частая",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Умная",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 47,
+      "social": 89,
+      "order": 38,
+      "courage": 63,
+      "dreamy": 89,
+      "cool": 50,
+      "foodie": 44,
+      "charisma": 72,
+      "curiosity": 83,
+      "adaptability": 73
+    },
+    "image": "/cats/havana-brown.webp",
+    "imageIndex": 16,
+    "fact": "Havana Brown — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Havana Brown has rich chocolate fur, green eyes, and a long muzzle with distinct whisker pads. Even its whiskers are generally brown.\n\nIn profile, the long head ends in a notably broad, squared-off muzzle. The warm chestnut color changes depth as the light moves, with the green eyes staying the strongest accent.",
+    "personalityEn": "A Havana may inspect interesting objects with a gentle tap of her paw. She likes to join in quiet household activities and often initiates play once she settles in.\n\nA Havana may inspect a new toy with a paw before chasing it. One attentive companion can be more appealing than a noisy gathering, and she’ll often repeat a game that gives her something to do with a person.",
+    "tagsEn": [
+      "Clever",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "himalayan",
+    "name": "Гималайская",
+    "nameEn": "Himalayan",
+    "latinName": "Himalayan",
+    "description": "Гималайская кошка сочетает длинную шерсть и округлую короткую мордочку перса с голубыми глазами и контрастным колор-пойнтом. Самые тёмные участки — мордочка, уши, лапы и хвост.\n\nНа фоне длинного воротника тёмная маска кажется особенно чёткой. Хвост и ноги обычно повторяют тон маски, а шерсть на теле остаётся светлее. На портрете проще всего сначала заметить сочетание голубых глаз и круглой головы.",
+    "personality": "Она обычно предпочитает спокойный дом и компанию знакомых людей. Её легко заинтересовать небольшой игрой, если оставить ей возможность самой выбрать темп.\n\nГималайская кошка часто обходит комнату неспешно и выбирает места, где её не тревожат проходящие мимо. Иногда ей достаточно того, что человек находится в той же комнате, а к игре она возвращается короткими подходами.",
+    "traits": "Спокойная, нежная и неторопливая.",
+    "rarity": "Необычная",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Спокойная",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 45,
+      "social": 94,
+      "order": 81,
+      "courage": 25,
+      "dreamy": 66,
+      "cool": 87,
+      "foodie": 27,
+      "charisma": 39,
+      "curiosity": 53,
+      "adaptability": 65
+    },
+    "image": "/cats/himalayan.webp",
+    "imageIndex": 17,
+    "fact": "Himalayan — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Himalayan pairs the Persian’s long coat and round, short face with blue eyes and contrasting points. The face, ears, legs, and tail carry the deepest color.\n\nThe dark mask stands out against the long ruff. The tail and legs generally echo the mask color, with lighter fur on the torso. In a portrait, blue eyes combined with the round head are often the quickest clue.",
+    "personalityEn": "A Himalayan typically enjoys a quiet home and familiar people. She can be drawn into a short game when she gets to set the pace.\n\nA Himalayan often makes an unhurried circuit before choosing a spot away from foot traffic. A person in the same room can be company enough, and play often comes in short bursts.",
+    "tagsEn": [
+      "Calm",
+      "Companion"
+    ]
+  },
+  {
+    "id": "japanese-bobtail",
+    "name": "Японский бобтейл",
+    "nameEn": "Japanese Bobtail",
+    "latinName": "Japanese Bobtail",
+    "description": "Короткий хвост японского бобтейла напоминает мягкий помпон. Длинные задние ноги и высокий постав ушей подчёркивают лёгкий, собранный силуэт.\n\nФорма хвоста индивидуальна, поэтому два помпона могут выглядеть совсем по-разному. На рисунке показан трёхцветный вариант с контрастными белыми, чёрными и рыжими участками, но короткий хвост остаётся ориентиром при любом окрасе.",
+    "personality": "Японский бобтейл часто отвечает людям негромкими переливчатыми звуками. Охотно включается в игру с предметами, которые можно догнать и принести.\n\nБобтейл нередко подходит, чтобы посмотреть на источник нового звука, и может ответить человеку тихой трелью. Особенно удачной бывает игра с лёгкой игрушкой, которую удобно не только догнать, но и вернуть.",
+    "traits": "Активная, общительная и умная.",
+    "rarity": "Редкая",
+    "habitat": "Активная среда",
+    "tags": [
+      "Активная",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 64,
+      "social": 55,
+      "order": 32,
+      "courage": 55,
+      "dreamy": 35,
+      "cool": 35,
+      "foodie": 87,
+      "charisma": 33,
+      "curiosity": 91,
+      "adaptability": 91
+    },
+    "image": "/cats/japanese-bobtail.webp",
+    "imageIndex": 18,
+    "fact": "Japanese Bobtail — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Japanese Bobtail’s short tail looks like a soft pom-pom. Long hind legs and high-set ears emphasize a light, well-balanced silhouette.\n\nEvery tail is shaped a little differently, so two pom-poms may have very different outlines. The illustration shows a striking three-color coat, but a short tail is a useful clue in any color.",
+    "personalityEn": "A Japanese Bobtail often responds to people with soft, varied sounds. Fetch and other games with moving toys are likely to get her involved.\n\nA Bobtail may come over to investigate a new sound and answer a person with a quiet trill. Fetch works particularly well with a light toy she can easily carry.",
+    "tagsEn": [
+      "Active",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "korat",
+    "name": "Корат",
+    "nameEn": "Korat",
+    "latinName": "Korat",
+    "description": "Корат — короткошёрстная кошка с серебристо-голубым блеском. Широкий лоб и сужающийся подбородок образуют сердцевидный контур, который подчёркивают большие зелёные глаза.\n\nСеребро сильнее заметно на кончиках шерсти и даёт светлый отблеск при движении головы. Если посмотреть прямо спереди, широкая зона вокруг глаз постепенно сужается к подбородку, подчёркивая форму сердца.",
+    "personality": "Корат тесно привязывается к привычным людям и часто выбирает одного спутника для домашних дел. Резкие перемены переносит легче, когда рядом остаётся кто-то знакомый.\n\nЧасто держит выбранного человека в поле зрения и подходит сам, когда в комнате становится тише. Корат охотнее исследует изменения в спокойном порядке, прислушиваясь и проверяя предметы по одному.",
+    "traits": "Преданная, внимательная и чувствительная.",
+    "rarity": "Частая",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Преданная",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 93,
+      "social": 94,
+      "order": 41,
+      "courage": 85,
+      "dreamy": 95,
+      "cool": 46,
+      "foodie": 58,
+      "charisma": 92,
+      "curiosity": 79,
+      "adaptability": 56
+    },
+    "image": "/cats/korat.webp",
+    "imageIndex": 19,
+    "fact": "Korat — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Korat is a silver-blue shorthair with a shimmering coat. A broad forehead and tapering chin form a heart-shaped face around large green eyes.\n\nThe silvery hair tips catch the light when the head moves. From the front, the wide area around the eyes narrows toward the chin and brings out the heart shape.",
+    "personalityEn": "A Korat tends to bond closely with familiar people and may pick a favorite person to follow around. Big changes are easier to navigate with that person nearby.\n\nA Korat often keeps a favorite person within sight and comes over as the room quiets down. He tends to investigate changes in an orderly way, listening and checking one unfamiliar thing at a time.",
+    "tagsEn": [
+      "Loyal",
+      "Refined"
+    ]
+  },
+  {
+    "id": "laperm",
+    "name": "Лаперм",
+    "nameEn": "LaPerm",
+    "latinName": "LaPerm",
+    "description": "У лаперма мягкие свободные завитки, особенно заметные на шее, животе и у основания ушей. Шерсть бывает от короткой волнистой до полудлинной с выраженными кольцами.\n\nЗавитки неодинаковы по плотности: вокруг мордочки они могут казаться лёгкими и растрёпанными, а на воротнике складываться в более отчётливые кольца. Пушистый хвост помогает заметить фактуру у полудлинношёрстных лапермов.",
+    "personality": "Лаперм охотно приходит за вниманием, но умеет сам найти себе занятие. Во время игры он часто возвращается к человеку за новой подсказкой или игрушкой.\n\nЛаперм часто совмещает исследование комнаты с короткими визитами к знакомому человеку. Переставленная коробка может привлечь его внимание сразу, но интерес к игрушке обычно дольше держится, если кто-то играет вместе с ним.",
+    "traits": "Ласковая, игривая и любопытная.",
+    "rarity": "Необычная",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Ласковая",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 79,
+      "social": 52,
+      "order": 94,
+      "courage": 50,
+      "dreamy": 64,
+      "cool": 76,
+      "foodie": 72,
+      "charisma": 81,
+      "curiosity": 86,
+      "adaptability": 83
+    },
+    "image": "/cats/laperm.webp",
+    "imageIndex": 20,
+    "fact": "LaPerm — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "Soft, loose curls are especially visible at the LaPerm’s neck, belly, and ear bases. Coats range from short and wavy to semi-long with distinct ringlets.\n\nCurl density varies: fur around the face can look loosely tousled while the ruff has more defined ringlets. A plumed tail shows off the texture on semi-longhaired LaPerms.",
+    "personalityEn": "A LaPerm likes attention and can still keep herself busy. During play she’ll often come back to a person for another cue or toy.\n\nA LaPerm often alternates between exploring the room and checking in with someone familiar. Moving a cardboard box may catch his eye immediately, and a toy holds interest longer when a person joins him.",
+    "tagsEn": [
+      "Affectionate",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "maine-coon",
+    "name": "Мейн-кун",
+    "nameEn": "Maine Coon",
+    "latinName": "Maine Coon",
+    "description": "Мейн-кун — крупная длиннотелая кошка с широковатой квадратной мордой, высокими ушами и большим пушистым хвостом. Густой воротник и кисточки на ушах особенно заметны на портрете.\n\nДлинная шерсть ложится неровно по контуру: на плечах она обычно короче, а под животом и у задних ног образует заметные пряди. Крупные лапы и длинный прямоугольный корпус видны даже в спокойной стойке. На портрете хорошо читается переход от широких скул к квадратной морде.",
+    "personality": "Он нередко следует за семьёй из комнаты в комнату и отвечает коротким мурлыкающим трелем. Любит совместную игру, сохраняя собственную дистанцию для отдыха.\n\nМейн-кун часто участвует в делах из соседней комнаты или с пола рядом, как будто держит в поле зрения всю семью. Любит игрушки, которые можно не сразу схватить, а сперва выследить. Нередко подходит к человеку с тихим звуком, прежде чем начать игру.",
+    "traits": "Дружелюбная, умная и уравновешенная.",
+    "rarity": "Редкая",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Дружелюбная",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 91,
+      "social": 82,
+      "order": 40,
+      "courage": 56,
+      "dreamy": 53,
+      "cool": 33,
+      "foodie": 68,
+      "charisma": 27,
+      "curiosity": 88,
+      "adaptability": 89
+    },
+    "image": "/cats/maine-coon.webp",
+    "imageIndex": 21,
+    "fact": "Maine Coon — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Maine Coon is large and long-bodied, with a broad, square muzzle, tall ears, and a full plume of a tail. A shaggy ruff and ear tufts complete the portrait.\n\nThe shaggy coat changes length along the outline: it’s typically shorter over the shoulders and hangs in longer strands along the belly and hind legs. Broad paws and a rectangular body are visible even when the cat is standing still. The square muzzle is an especially useful clue in a portrait.",
+    "personalityEn": "A Maine Coon often follows the family from room to room, answering in a short trill. He enjoys group play and still likes a spot of his own when it’s time to rest.\n\nA Maine Coon often keeps track of the family from the floor nearby or the next room. Toys that give him a chance to stalk before he pounces can keep him involved. He may announce himself with a quiet sound before coming over to play.",
+    "tagsEn": [
+      "Friendly",
+      "Companion"
+    ]
+  },
+  {
+    "id": "manx",
+    "name": "Мэнкс",
+    "nameEn": "Manx",
+    "latinName": "Manx",
+    "description": "У мэнкса округлая спина, крепкие задние ноги и короткая густая шерсть. Длина хвоста варьируется от почти полного отсутствия до обычной, поэтому бесхвостость — самый известный вариант.\n\nОсобенно хорошо порода узнаётся сбоку: линия спины поднимается к мощным задним лапам и переходит к аккуратно округлённому крупу. Из-за короткого корпуса и широкой груди фигура кажется собранной, даже когда кошка стоит на месте.",
+    "personality": "Мэнкс обычно уверенно чувствует себя дома и охотно включается в совместные игры. После короткой активной вылазки может долго наблюдать за происходящим с одного места.\n\nМэнкс способен переключаться между беготнёй и очень неподвижным наблюдением. В новом помещении часто делает короткий обход, а затем выбирает место, из которого видны и люди, и проход.",
+    "traits": "Спокойная, преданная и игривая.",
+    "rarity": "Частая",
+    "habitat": "Активная среда",
+    "tags": [
+      "Спокойная",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 79,
+      "social": 54,
+      "order": 53,
+      "courage": 25,
+      "dreamy": 34,
+      "cool": 32,
+      "foodie": 54,
+      "charisma": 33,
+      "curiosity": 73,
+      "adaptability": 82
+    },
+    "image": "/cats/manx.webp",
+    "imageIndex": 22,
+    "fact": "Manx — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Manx has a rounded back, strong hindquarters, and a dense short coat. Tail length varies from virtually absent to full length, with the tailless look being the best known.\n\nA side view is particularly useful. The back rises toward the powerful hindquarters and ends in a neat rounded rump. The short body and broad chest give the outline a compact look even at rest.",
+    "personalityEn": "A Manx usually feels confident at home and enjoys playing alongside the family. After a burst of activity, she may settle in one spot to watch the room.\n\nA Manx can switch between a burst of running and very still watchfulness. In a new room she may make one quick circuit before choosing a spot with a view of both the people and the doorway.",
+    "tagsEn": [
+      "Calm",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "munchkin",
+    "name": "Манчкин",
+    "nameEn": "Munchkin",
+    "latinName": "Munchkin",
+    "description": "У манчкина укороченные ноги и корпус обычной для кошки длины, из-за чего силуэт кажется приземистым. Шерсть может быть короткой или полудлинной, а окрас — самым разным.\n\nНа иллюстрации боковой ракурс подчёркивает разницу между длиной корпуса и высотой лап. Устойчивая посадка и привычные пропорции головы помогают отличить породную особенность от общего миниатюрного сложения.",
+    "personality": "Он часто остаётся любопытным и первым замечает игрушки на полу. Любит знакомиться с делами человека на доступной ему высоте.\n\nИнтерес часто вызывают доступные с пола укрытия, шуршащие предметы и игры на маленьком пространстве. Манчкин может несколько раз возвращаться к одному и тому же предмету, особенно если тот меняет положение при касании.",
+    "traits": "Общительная, смелая и игривая.",
+    "rarity": "Необычная",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Общительная",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 67,
+      "social": 34,
+      "order": 90,
+      "courage": 55,
+      "dreamy": 60,
+      "cool": 87,
+      "foodie": 52,
+      "charisma": 94,
+      "curiosity": 86,
+      "adaptability": 83
+    },
+    "image": "/cats/munchkin.webp",
+    "imageIndex": 23,
+    "fact": "Munchkin — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "Short legs under a body of typical feline length create the Munchkin’s low silhouette. Coats can be short or semi-long and come in many colors.\n\nThe side view in the illustration emphasizes body length relative to leg height. A steady stance and familiar head proportions make the short legs easy to distinguish from an overall miniature build.",
+    "personalityEn": "A Munchkin often notices floor-level toys right away. He likes to look in on whatever his people are doing at a height he can easily reach.\n\nFloor-level hideaways, rustling objects, and games in a small space can be especially interesting. He may revisit the same object repeatedly, particularly when it moves at a touch.",
+    "tagsEn": [
+      "Sociable",
+      "Refined"
+    ]
+  },
+  {
+    "id": "nebelung",
+    "name": "Нибелунг",
+    "nameEn": "Nebelung",
+    "latinName": "Nebelung",
+    "description": "У небелунга длинная шелковистая голубая шерсть с серебристым блеском и пушистый хвост. Зелёные глаза заметно оживляют спокойный серо-голубой силуэт.\n\nСеребристый блеск сильнее читается на верхней линии корпуса, где отдельные волоски ловят свет. В мягком освещении шерсть может казаться серой и почти однотонной, а при движении заметны более светлые кончики и плавные очертания хвоста.",
+    "personality": "Ему удобно сначала наблюдать за гостями из безопасного угла. Когда дома тихо, небелунг сам ищет компанию знакомого человека.\n\nНовое он иногда изучает не сразу: сперва слушает из-за дверного проёма, а через некоторое время возвращается проверить комнату. С домашними может быть внимательным и ласковым, особенно когда встреча происходит в привычном месте.",
+    "traits": "Тихая, преданная и деликатная.",
+    "rarity": "Редкая",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Тихая",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 41,
+      "social": 85,
+      "order": 56,
+      "courage": 85,
+      "dreamy": 77,
+      "cool": 49,
+      "foodie": 37,
+      "charisma": 37,
+      "curiosity": 67,
+      "adaptability": 49
+    },
+    "image": "/cats/nebelung.webp",
+    "imageIndex": 24,
+    "fact": "Nebelung — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Nebelung’s long, silky blue coat catches the light with a silver sheen, and the tail is richly plumed. Green eyes brighten the soft blue-gray silhouette.\n\nThe silver sheen is most apparent along the upper body, where individual hairs catch the light. The coat can look almost uniformly gray in soft lighting, then reveal brighter tips and the shifting outline of the plume as the cat moves.",
+    "personalityEn": "A Nebelung often watches visitors from a comfortable distance. Once the house settles down, he’ll actively seek the company of someone he knows.\n\nHe may study something new in stages, listening from a doorway first and returning to inspect the room later. Around his own people he can be attentive and affectionate, especially in familiar spots.",
+    "tagsEn": [
+      "Quiet",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "norwegian-forest",
+    "name": "Норвежская лесная",
+    "nameEn": "Norwegian Forest",
+    "latinName": "Norwegian Forest",
+    "description": "Норвежская лесная кошка узнаётся по треугольной голове, длинному пушистому хвосту и густому двойному покрову. Зимой особенно заметны воротник и шерсть на задних лапах.\n\nТреугольный контур лучше читается спереди, если мысленно провести линии от ушей к подбородку. Прямой профиль и густая шерсть вокруг шеи создают совсем разные впечатления в зависимости от ракурса: голова может казаться изящнее, чем крупный корпус.",
+    "personality": "Она любит высокие точки обзора и нередко следует своим маршрутам по дому. Тихую компанию ценит с высоты любимой полки или рядом на диване.\n\nНорвежская лесная часто находит возможность подняться над уровнем происходящего. Высокое, знакомое место позволяет ей спокойно привыкать к гостям, а к человеку она может спуститься позже, когда сама захочет общения.",
+    "traits": "Самостоятельная, смелая и спокойная.",
+    "rarity": "Частая",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Самостоятельная",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 80,
+      "social": 87,
+      "order": 93,
+      "courage": 77,
+      "dreamy": 84,
+      "cool": 31,
+      "foodie": 37,
+      "charisma": 32,
+      "curiosity": 89,
+      "adaptability": 72
+    },
+    "image": "/cats/norwegian-forest.webp",
+    "imageIndex": 25,
+    "fact": "Norwegian Forest — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Norwegian Forest Cat has a triangular head, a long bushy tail, and a thick double coat. The ruff and feathering on the hind legs are especially noticeable in winter.\n\nFrom the front you can trace the triangular outline from the ears to the chin. A straight side profile and the heavy ruff make the head look comparatively refined against the substantial body.",
+    "personalityEn": "She enjoys high vantage points and often keeps routes of her own around the house. Quiet company suits her, whether from a favorite shelf or the sofa beside you.\n\nA Norwegian Forest Cat often finds a way to get above the action. A familiar high perch lets her get used to visitors in comfort, and she may climb down later when she wants company.",
+    "tagsEn": [
+      "Independent",
+      "Companion"
+    ]
+  },
+  {
+    "id": "ocicat",
+    "name": "Оцикет",
+    "nameEn": "Ocicat",
+    "latinName": "Ocicat",
+    "description": "Оцикет — спортивная короткошёрстная кошка с чёткими пятнами и глазами миндалевидной формы. Дикий на вид рисунок появился в результате разведения домашних пород.\n\nНа боках рисунок складывается из отдельных пятен, а у шеи и на конечностях чаще напоминает полосы. В стойке видно, как относительно вытянутый корпус и крепкие лапы поддерживают подвижный силуэт.",
+    "personality": "Оцикет быстро встраивается в домашний распорядок и любит занятия, где есть задача и награда. В компании он обычно раньше других выходит узнать, что происходит.\n\nОцикету нравится, когда игра меняется по ходу: человек убирает игрушку за угол или переставляет препятствие. Контакт нередко начинается с того, что кошка подходит проверить, что человек держит в руках или куда собирается идти.",
+    "traits": "Активная, дружелюбная и умная.",
+    "rarity": "Необычная",
+    "habitat": "Активная среда",
+    "tags": [
+      "Активная",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 68,
+      "social": 38,
+      "order": 56,
+      "courage": 49,
+      "dreamy": 49,
+      "cool": 93,
+      "foodie": 82,
+      "charisma": 42,
+      "curiosity": 93,
+      "adaptability": 88
+    },
+    "image": "/cats/ocicat.webp",
+    "imageIndex": 26,
+    "fact": "Ocicat — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Ocicat is an athletic shorthair with defined spots and almond-shaped eyes. This wild-looking pattern was developed entirely from domestic breeds.\n\nSeparate spots cover the sides, with more bandlike markings around the neck and legs. A standing pose makes the long body and strong paws that support the athletic outline particularly clear.",
+    "personalityEn": "An Ocicat picks up household routines quickly and likes games with a task and a reward. In company he may be one of the first to come out and investigate.\n\nAn Ocicat enjoys games that change midstream, such as a toy disappearing around the corner or an obstacle moving to a new spot. A visit might begin with the cat checking what someone is holding or where they’re going.",
+    "tagsEn": [
+      "Active",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "oriental-shorthair",
+    "name": "Ориентальная короткошёрстная",
+    "nameEn": "Oriental Shorthair",
+    "latinName": "Oriental Shorthair",
+    "description": "Ориентальная короткошёрстная отличается длинным клиновидным лицом, очень крупными ушами и тонким хвостом. Гладкая шерсть подчёркивает линии тела и встречается во множестве окрасов.\n\nЕсли смотреть спереди, наружные края ушей словно продолжают линии клина от кончика носа. Тонкий ровный контур заметен по всему корпусу. Однотонный окрас особенно хорошо показывает форму, а рисунчатый делает силуэт контрастнее.",
+    "personality": "Ориентал любит разговаривать с людьми и может настойчиво напомнить о себе. Его интересуют совместные занятия, особенно когда за игрой сразу следует внимание.\n\nОриентал часто сам задаёт темп общения: отвечает на голос, идёт следом и напоминает о любимой игре. Он может привыкнуть к новому домашнему распорядку, если в нём остаются регулярные занятия вместе с человеком.",
+    "traits": "Общительная, энергичная и эмоциональная.",
+    "rarity": "Редкая",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Общительная",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 79,
+      "social": 48,
+      "order": 60,
+      "courage": 84,
+      "dreamy": 56,
+      "cool": 34,
+      "foodie": 81,
+      "charisma": 95,
+      "curiosity": 92,
+      "adaptability": 82
+    },
+    "image": "/cats/oriental-shorthair.webp",
+    "imageIndex": 27,
+    "fact": "Oriental Shorthair — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "A long wedge-shaped face, very large ears, and a slim tail define the Oriental Shorthair. The sleek coat follows the body’s lines and comes in many colors.\n\nFrom the front, the outer edges of the ears seem to extend the wedge that begins at the nose. The clean, fine outline continues along the body. A solid color shows the shape especially well, while patterned coats emphasize contrast.",
+    "personalityEn": "An Oriental likes to talk to people and can be quite direct about asking for attention. Shared activities hold his interest, especially when play leads to a little affection.\n\nAn Oriental often sets the pace of an interaction by answering your voice, following along, and inviting you to repeat a favorite game. A new routine can be easier when familiar shared activities stay part of the day.",
+    "tagsEn": [
+      "Sociable",
+      "Refined"
+    ]
+  },
+  {
+    "id": "persian",
+    "name": "Персидская",
+    "nameEn": "Persian",
+    "latinName": "Persian",
+    "description": "У персидской кошки длинная густая шерсть, объёмный воротник, круглая голова и короткая широкая мордочка. На иллюстрации перс тёмно-серый, с маленькими ушами и янтарными глазами.\n\nСбоку особенно заметны приплюснутая переносица и небольшие уши, почти скрытые шерстью воротника. Тело кажется ещё шире из-за длинных прядей по бокам, а короткие крепкие лапы поддерживают приземистый силуэт. Графитовый оттенок на иллюстрации сохраняется и в тени, подчёркивая янтарный цвет глаз.",
+    "personality": "Перс ценит спокойный распорядок, мягкое место и компанию без суеты. Он охотно проводит время рядом с человеком, а интерес к игре чаще проявляет короткими подходами.\n\nПерсу часто нравится наблюдать за комнатой с низкой мягкой лежанки или соседнего кресла. Проявляет внимание короткими визитами и любит, когда игра начинается спокойно: например, игрушка шуршит рядом, прежде чем двинуться дальше. Привычные места отдыха и предсказуемое общение помогают ему освоиться в новой обстановке.",
+    "traits": "Невозмутимая, ласковая и домашняя.",
+    "rarity": "Частая",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Невозмутимая",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 37,
+      "social": 31,
+      "order": 94,
+      "courage": 26,
+      "dreamy": 36,
+      "cool": 55,
+      "foodie": 46,
+      "charisma": 77,
+      "curiosity": 56,
+      "adaptability": 59
+    },
+    "image": "/cats/persian.webp",
+    "imageIndex": 28,
+    "fact": "Persian — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Persian has a long dense coat, a full ruff, a round head, and a broad, short muzzle. Our illustration shows a dark charcoal Persian with small ears and amber eyes.\n\nIn profile, look for the very short bridge of the nose and small ears partly hidden by the ruff. Long strands over the sides add width, while short sturdy legs keep the silhouette low. The portrait uses deep graphite fur against amber eyes.",
+    "personalityEn": "A Persian appreciates a quiet routine, a soft resting place, and unhurried company. He likes to spend time near his people and tends to join in play in short bursts.\n\nA Persian often prefers to watch the room from a low cushion or the next armchair. He may check in briefly and appreciates a slow start to play, such as a toy rustling nearby before it moves away. Familiar resting spots and predictable company can help him settle somewhere new.",
+    "tagsEn": [
+      "Unflappable",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "ragamuffin",
+    "name": "Рагамаффин",
+    "nameEn": "Ragamuffin",
+    "latinName": "Ragamuffin",
+    "description": "Рагамаффин — крупная кошка с мягкой полудлинной шерстью, широкой грудью и округлым выражением мордочки. У породы много расцветок, включая рыже-белую с крупными пятнами.\n\nШирокая голова и полные подушечки усов придают мордочке спокойное округлое выражение. Длинный хвост и мягкий объём по бокам заметны на любой расцветке. У нашей рыже-белой кошки особенно легко увидеть границу прядей на шее и груди.",
+    "personality": "Рагамаффин обычно спокойно встречает знакомых людей и охотно остаётся рядом во время их дел. Любит совместные игры в умеренном темпе и долгие передышки.\n\nРагамаффин может обходить семью по кругу, ненадолго останавливаясь рядом с каждым. Часто охотно даёт вовлечь себя в знакомую игру, а после выбирает место, с которого по-прежнему видно, чем заняты люди.",
+    "traits": "Очень ласковая, спокойная и дружелюбная.",
+    "rarity": "Необычная",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Очень ласковая",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 90,
+      "social": 86,
+      "order": 52,
+      "courage": 76,
+      "dreamy": 32,
+      "cool": 46,
+      "foodie": 73,
+      "charisma": 25,
+      "curiosity": 65,
+      "adaptability": 86
+    },
+    "image": "/cats/ragamuffin.webp",
+    "imageIndex": 29,
+    "fact": "Ragamuffin — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Ragamuffin is a large cat with soft semi-long fur, a broad chest, and a rounded expression. The breed comes in many colors, including bold orange-and-white patches.\n\nA broad head and full whisker pads give the face its soft, rounded expression. The long tail and full sides stand out in any color. Our orange-and-white cat makes it particularly easy to see the separate strands at the neck and chest.",
+    "personalityEn": "A Ragamuffin usually greets familiar people calmly and stays close as they go about their day. Moderate play and long breaks are a good match.\n\nA Ragamuffin may make a round of the family, pausing beside each person. She often joins a familiar game willingly and then rests somewhere she can keep watching the household.",
+    "tagsEn": [
+      "Very affectionate",
+      "Companion"
+    ]
+  },
+  {
+    "id": "ragdoll",
+    "name": "Рэгдолл",
+    "nameEn": "Ragdoll",
+    "latinName": "Ragdoll",
+    "description": "Рэгдолл — крупная полудлинношёрстная кошка с яркими голубыми глазами и колор-пойнтом. У биколора белый треугольник на мордочке выделяется на более тёмном фоне.\n\nВыразительный рисунок лучше всего заметен на мордочке и лапах, тогда как на груди и по бокам полудлинная шерсть ложится мягкими прядями. Рэгдоллы бывают и без белой отметины на носу, поэтому вместе с окрасом стоит смотреть на насыщенный цвет глаз и общий крупный силуэт.",
+    "personality": "Рэгдолл часто встречает людей у двери и выбирает место рядом с семьёй. Он охотно поиграет, если игра проходит в спокойном темпе и на знакомой территории.\n\nЕго часто застают на полу или диване в одной комнате с людьми, даже когда все заняты разными делами. Рэгдолл может заинтересоваться игрушкой и остаться следить за ней глазами, пока не подберётся удобный момент для прыжка.",
+    "traits": "Спокойная, общительная и доверчивая.",
+    "rarity": "Редкая",
+    "habitat": "Активная среда",
+    "tags": [
+      "Спокойная",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 58,
+      "social": 83,
+      "order": 61,
+      "courage": 79,
+      "dreamy": 87,
+      "cool": 44,
+      "foodie": 49,
+      "charisma": 62,
+      "curiosity": 63,
+      "adaptability": 84
+    },
+    "image": "/cats/ragdoll.webp",
+    "imageIndex": 30,
+    "fact": "Ragdoll — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "A large semi-longhair, the Ragdoll has bright blue eyes and a pointed coat. In the bicolor pattern, an inverted white V contrasts with darker facial markings.\n\nThe face and feet show the markings most clearly, with soft strands of longer fur along the chest and sides. Some Ragdolls lack the white blaze, so the blue eyes and substantial silhouette help when identifying other patterns.",
+    "personalityEn": "A Ragdoll often meets people at the door and chooses a resting spot near the family. He’ll join a game when it unfolds at an easy pace in familiar surroundings.\n\nHe’s often found on the floor or sofa in the same room as his people, even when everyone is doing something different. A toy may hold his attention from a distance until the moment feels right to pounce.",
+    "tagsEn": [
+      "Calm",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "russian-blue",
+    "name": "Русская голубая",
+    "nameEn": "Russian Blue",
+    "latinName": "Russian Blue",
+    "description": "Русская голубая — стройная кошка с двойной серо-голубой шерстью и серебристыми кончиками волосков. Зелёные глаза и чёткий клин мордочки хорошо видны даже в мягком свете.\n\nГустая шерсть приподнимается над корпусом, добавляя объём стройной фигуре. Серебристые кончики заметнее по линии спины и на мордочке. На серо-голубом фоне зелёные глаза выглядят особенно яркими, даже если на портрете почти нет других цветов.",
+    "personality": "С незнакомцами она часто сохраняет дистанцию, а с близкими сама приходит за лаской и игрой. Ей нравятся привычные уголки и тихие способы общаться.\n\nРусская голубая нередко наблюдает за посетителем из укромного места, затем подходит ближе, когда в комнате станет привычно тихо. В знакомой компании способна долго следить за игрой, прятать игрушку под мебель и возвращаться за ней несколько раз.",
+    "traits": "Наблюдательная, аккуратная и преданная.",
+    "rarity": "Частая",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Наблюдательная",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 52,
+      "social": 91,
+      "order": 94,
+      "courage": 32,
+      "dreamy": 65,
+      "cool": 32,
+      "foodie": 31,
+      "charisma": 86,
+      "curiosity": 81,
+      "adaptability": 57
+    },
+    "image": "/cats/russian-blue.webp",
+    "imageIndex": 31,
+    "fact": "Russian Blue — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Russian Blue is slender, with a blue-gray double coat and silver-tipped hairs. Green eyes and a clean, wedge-shaped face stand out even in soft light.\n\nDense fur stands away from the slim body, softening its outline. Silver tips are especially visible along the back and around the face. The green eyes look vivid against the blue-gray coat even in an otherwise quiet portrait.",
+    "personalityEn": "A Russian Blue may give strangers space and seek attention or play from her own people. Familiar spots and quiet ways of interacting suit her well.\n\nA Russian Blue may study a visitor from a sheltered spot and approach after the room settles. With familiar people she may follow a game for a long time, hide a toy under furniture, and return several times to retrieve it.",
+    "tagsEn": [
+      "Observant",
+      "Refined"
+    ]
+  },
+  {
+    "id": "savannah",
+    "name": "Саванна",
+    "nameEn": "Savannah",
+    "latinName": "Savannah",
+    "description": "Саванна выделяется длинными ногами, большими вертикальными ушами и пятнистой шерстью. Высота корпуса и чёткие сплошные пятна напоминают о внешности сервала, участвовавшего в создании породы.\n\nХорошо видно, как высоко над землёй держится корпус на длинных лапах. Крупные уши задают узнаваемый силуэт даже издалека, а короткий контрастный узор из отдельных пятен делает его ещё заметнее.",
+    "personality": "Её обычно увлекает всё, что можно исследовать в движении. Сложные игрушки и возможность безопасно взбираться выше помогают занять её надолго.\n\nСаванна может сразу проверять новые маршруты и возвращаться к предмету с разных сторон. Игры, в которых чередуются прыжки, поиски и наблюдение, часто занимают её дольше, чем один повторяющийся бросок игрушки.",
+    "traits": "Очень активная, смелая и любознательная.",
+    "rarity": "Необычная",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Очень активная",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 92,
+      "social": 45,
+      "order": 32,
+      "courage": 90,
+      "dreamy": 35,
+      "cool": 48,
+      "foodie": 33,
+      "charisma": 33,
+      "curiosity": 98,
+      "adaptability": 63
+    },
+    "image": "/cats/savannah.webp",
+    "imageIndex": 32,
+    "fact": "Savannah — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Savannah is tall on long legs, with large upright ears and a spotted coat. Its height and solid spots evoke the serval ancestry of the breed.\n\nThe long legs hold the body visibly high off the ground. Tall ears make the outline easy to recognize from a distance, and the contrast of separate spots adds to the effect.",
+    "personalityEn": "A Savannah is often drawn to anything she can explore on the move. Challenging toys and safe ways to climb can hold her attention for a long time.\n\nA Savannah may test a new route immediately and approach the same object from different directions. Games that switch between climbing, tracking, and waiting can hold her interest longer than repeatedly throwing one toy.",
+    "tagsEn": [
+      "Very active",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "scottish-fold",
+    "name": "Шотландская вислоухая",
+    "nameEn": "Scottish Fold",
+    "latinName": "Scottish Fold",
+    "description": "Скоттиш-фолд узнаваем по ушам, загнутым вперёд и вниз, и круглой мордочке. Складку уха вызывает наследственное изменение хрящевой ткани.\n\nДаже в профиль линия уха у фолда оставляет открытым округлый контур головы. Широко поставленные глаза и мягкие очертания щёк особенно заметны на портрете, а выраженность сгиба у разных кошек может отличаться.",
+    "personality": "Скоттиш-фолд часто выбирает место, откуда видно всю семью, и охотно остаётся рядом с тихим человеком. В игре предпочитает понятные игрушки и возможность сделать паузу.\n\nФолд часто выбирает спокойное соседство с человеком, который занимается своим делом. С короткими паузами и возможностью самому подойти или отойти он охотно включается в игру на знакомом месте.",
+    "traits": "Спокойная, ласковая и деликатная.",
+    "rarity": "Редкая",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Спокойная",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 55,
+      "social": 76,
+      "order": 80,
+      "courage": 56,
+      "dreamy": 30,
+      "cool": 35,
+      "foodie": 78,
+      "charisma": 91,
+      "curiosity": 61,
+      "adaptability": 73
+    },
+    "image": "/cats/scottish-fold.webp",
+    "imageIndex": 33,
+    "fact": "Scottish Fold — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "Forward-folding ears and a round face give the Scottish Fold its familiar look. The ear fold comes from an inherited change affecting cartilage.\n\nEven in profile, the ear shape leaves the round outline of the head visible. Widely spaced eyes and soft cheeks give the face its familiar expression, and the degree of fold varies among individual cats.",
+    "personalityEn": "A Fold often finds a spot with a view of the family and is glad to keep a quiet person company. Simple toys and plenty of pauses usually suit her style.\n\nA Fold often chooses quiet company beside someone occupied with their own task. Short pauses and the option to come and go on her own help make games in familiar places inviting.",
+    "tagsEn": [
+      "Calm",
+      "Companion"
+    ]
+  },
+  {
+    "id": "selkirk-rex",
+    "name": "Селкирк-рекс",
+    "nameEn": "Selkirk Rex",
+    "latinName": "Selkirk Rex",
+    "description": "У селкирк-рекса широкая круглая голова и густая шерсть, собранная в мягкие кудри. Завитки особенно заметны вокруг шеи и на хвосте, а иногда закручиваются и усы.\n\nУ короткошёрстных селкирков шерсть выглядит более плотной и плюшевой, а на длинной версии рисунок завитков заметен отдельными прядями. Круглые глаза и широкие щёки видны даже под объёмной шерстью на шее.",
+    "personality": "Он обычно терпеливо наблюдает за домашней суетой и подходит ближе, когда сам хочет внимания. Чередует игры с долгим отдыхом на виду у семьи.\n\nОн может спокойно наблюдать за активной семьёй, пока не появится дело, к которому захочется присоединиться. После нескольких подходов к игрушке часто возвращается к соседней подушке и продолжает следить за движением оттуда.",
+    "traits": "Терпеливая, дружелюбная и уравновешенная.",
+    "rarity": "Частая",
+    "habitat": "Активная среда",
+    "tags": [
+      "Терпеливая",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 58,
+      "social": 51,
+      "order": 65,
+      "courage": 55,
+      "dreamy": 58,
+      "cool": 75,
+      "foodie": 41,
+      "charisma": 63,
+      "curiosity": 69,
+      "adaptability": 86
+    },
+    "image": "/cats/selkirk-rex.webp",
+    "imageIndex": 34,
+    "fact": "Selkirk Rex — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Selkirk Rex has a broad round head and a dense coat of soft curls. Ringlets show strongly on the neck and tail, and even the whiskers may curl.\n\nShorthaired Selkirks have a denser plush look, while the longer coat shows curls in distinct locks. Round eyes and broad cheeks are visible even with generous fur around the neck.",
+    "personalityEn": "A Selkirk often watches household activity patiently and comes closer when he wants attention. Games alternate with long rests somewhere he can see the family.\n\nHe may quietly watch a busy household until something comes along that he wants to join. After a few attempts at catching a toy, he often returns to a nearby cushion and watches from there.",
+    "tagsEn": [
+      "Patient",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "siamese",
+    "name": "Сиамская",
+    "nameEn": "Siamese",
+    "latinName": "Siamese",
+    "description": "Сиамскую кошку отличают стройное тело, клиновидная голова, голубые глаза и тёмные пойнты на светлой короткой шерсти. В профиль особенно заметны длинные линии от носа к ушам.\n\nПрофиль от лба к носу сочетается с продолжением клина между крупными ушами, создавая ясно читаемую геометрию головы. Светлый корпус и тёмные кончики лап, хвост и маска подчёркивают длину и лёгкость движений.",
+    "personality": "Сиамка часто сообщает голосом обо всём, что её интересует. Она стремится быть в курсе домашних дел и любит игры, в которых человек отвечает на её инициативу.\n\nОна часто реагирует голосом на вполне обычные события, например на возвращение человека или звук открывающегося шкафа. Сиамку нередко увлекает игра, которая включает разговор, поиск или новое правило, понятное по реакции партнёра.",
+    "traits": "Общительная, умная и эмоциональная.",
+    "rarity": "Необычная",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Общительная",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 83,
+      "social": 65,
+      "order": 34,
+      "courage": 26,
+      "dreamy": 83,
+      "cool": 37,
+      "foodie": 34,
+      "charisma": 93,
+      "curiosity": 93,
+      "adaptability": 76
+    },
+    "image": "/cats/siamese.webp",
+    "imageIndex": 35,
+    "fact": "Siamese — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Siamese combines a slender body and wedge-shaped head with blue eyes and dark points on a light short coat. In profile, the long lines from nose to ears are especially visible.\n\nThe lines from forehead to nose and from the muzzle to the large ears give the head a clear geometry. Dark points on the paws, tail, and face accent the length and lightness of the pale body.",
+    "personalityEn": "A Siamese often has something to say about whatever interests her. She likes knowing what the household is up to and enjoys games where you respond to her lead.\n\nA Siamese often comments on ordinary events such as someone getting home or a cupboard opening. Games that include a conversation, a search, or a new routine she can pick up from her partner can keep her involved.",
+    "tagsEn": [
+      "Sociable",
+      "Refined"
+    ]
+  },
+  {
+    "id": "siberian",
+    "name": "Сибирская",
+    "nameEn": "Siberian",
+    "latinName": "Siberian",
+    "description": "Сибирская кошка сочетает крепкий костяк с длинной густой шерстью. Объёмный воротник, округлые лапы и пушистый хвост подчёркивают её мощный силуэт.\n\nГустая шерсть образует плавные переходы на боках и более выраженные пряди воротника. Крупные круглые лапы и широкий корпус придают фигуре тяжесть, хотя в движении она выглядит собранной и ловкой.",
+    "personality": "Она нередко уверенно осваивает новые места и любит смотреть на дом сверху. После активной игры охотно возвращается к спокойной компании семьи.\n\nСибирская кошка часто использует пространство по вертикали: забирается выше, смотрит и выбирает маршрут вниз. В доме может следовать за одним из людей и в то же время легко переключаться между несколькими местами отдыха.",
+    "traits": "Смелая, уравновешенная и ласковая.",
+    "rarity": "Редкая",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Смелая",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 87,
+      "social": 89,
+      "order": 58,
+      "courage": 41,
+      "dreamy": 69,
+      "cool": 33,
+      "foodie": 56,
+      "charisma": 72,
+      "curiosity": 87,
+      "adaptability": 84
+    },
+    "image": "/cats/siberian.webp",
+    "imageIndex": 36,
+    "fact": "Siberian — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "A strong frame and long, dense fur give the Siberian its substantial build. A thick ruff, round paws, and a bushy tail emphasize its powerful outline.\n\nDense fur flows along the sides and forms more pronounced strands in the ruff. Large round feet and a broad body give the silhouette weight, while the cat can look agile and composed in motion.",
+    "personalityEn": "A Siberian often explores unfamiliar spots confidently and likes a good view from above. After vigorous play she’s happy to return to quiet company.\n\nA Siberian often uses a room vertically, climbing up, looking around, and choosing a route back down. She may follow someone through the house while still switching comfortably between several resting spots.",
+    "tagsEn": [
+      "Bold",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "singapura",
+    "name": "Сингапурская",
+    "nameEn": "Singapura",
+    "latinName": "Singapura",
+    "description": "Сингапура — небольшая кошка с большими глазами и ушами. Короткая шерсть окрашена в тёплую сепию с тикингом, а грудь и внутренние стороны лап светлее.\n\nНа небольшом корпусе особенно заметны большие уши и внимательный взгляд. Тикинг затемняет кончики шерсти на спине, а более светлый низ помогает разглядеть аккуратные линии лап даже на светлом фоне.",
+    "personality": "Она быстро замечает новое занятие и часто приходит проверить, чем занят человек. Чтобы отдохнуть, ищет тёплое место рядом или спокойную точку наблюдения.\n\nСингапура быстро замечает смену предметов на привычной поверхности, а тихий шорох способен вернуть её к игре после отдыха. Обычно пробует подойти сама и рассматривает новое на том расстоянии, которое выбрала.",
+    "traits": "Любознательная, активная и общительная.",
+    "rarity": "Частая",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Любознательная",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 45,
+      "social": 96,
+      "order": 94,
+      "courage": 63,
+      "dreamy": 92,
+      "cool": 26,
+      "foodie": 95,
+      "charisma": 63,
+      "curiosity": 95,
+      "adaptability": 75
+    },
+    "image": "/cats/singapura.webp",
+    "imageIndex": 37,
+    "fact": "Singapura — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Singapura is small, with large eyes and ears. Its short coat is warm, ticked sepia, with paler fur on the chest and inner legs.\n\nOversized-looking ears and an attentive gaze stand out against the small body. Ticking darkens the back, and the paler underside keeps the neat outline of the legs clear even against a light ground.",
+    "personalityEn": "A Singapura quickly notices a new activity and often comes over to see what you’re doing. A warm spot nearby or a quiet perch makes a good resting place.\n\nA Singapura quickly notices a change on a familiar surface, and a quiet rustle can bring her back to a game after a rest. She’ll often approach to investigate from a distance of her choosing.",
+    "tagsEn": [
+      "Curious",
+      "Companion"
+    ]
+  },
+  {
+    "id": "snowshoe",
+    "name": "Сноу-шу",
+    "nameEn": "Snowshoe",
+    "latinName": "Snowshoe",
+    "description": "Сноу-шу сочетает голубые глаза и тёмные пойнты с белыми лапами и часто белой отметиной на мордочке. Эти «снежные туфельки» хорошо видны на короткой шерсти.\n\nБелая отметина на мордочке может выглядеть как перевёрнутая буква V, а белые носочки встречаются разной высоты. Синяя радужка повторяется при разных вариантах отметин, поэтому помогает узнать кошку, даже если рисунок непривычен.",
+    "personality": "Сноу-шу любит компанию и нередко встречает дома любимого человека. Новые игры интересуют её особенно сильно, когда можно играть вдвоём.\n\nОна легко превращает ожидание у двери в приглашение к общению, а после встречи может пройтись за человеком до его следующего дела. Особенно часто задерживается рядом, если игрушка движется в ответ на её действия.",
+    "traits": "Социальная, умная и игривая.",
+    "rarity": "Необычная",
+    "habitat": "Активная среда",
+    "tags": [
+      "Социальная",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 38,
+      "social": 42,
+      "order": 58,
+      "courage": 39,
+      "dreamy": 38,
+      "cool": 95,
+      "foodie": 44,
+      "charisma": 59,
+      "curiosity": 81,
+      "adaptability": 85
+    },
+    "image": "/cats/snowshoe.webp",
+    "imageIndex": 38,
+    "fact": "Snowshoe — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Snowshoe pairs blue eyes and dark points with white feet and often a white facial blaze. Its namesake markings are easy to see on the short coat.\n\nA white blaze can read as an inverted V, and the white socks vary in height. Blue eyes remain a useful clue when the markings look different from the familiar pattern.",
+    "personalityEn": "A Snowshoe enjoys company and often greets her favorite person at home. New games are especially appealing when there’s someone to play along.\n\nA Snowshoe may turn a greeting at the door into an invitation to spend time together and then follow you to your next task. She’s especially likely to stay with a game when the toy moves in response to what she does.",
+    "tagsEn": [
+      "Sociable",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "somali",
+    "name": "Сомалийская",
+    "nameEn": "Somali",
+    "latinName": "Somali",
+    "description": "Сомалийская кошка напоминает длинношёрстную абиссинку: тёплый тикинг переливается на полудлинной шерсти. Пышный лисий хвост и большие уши завершают силуэт.\n\nПо сравнению с короткошёрстной абиссинкой на сомали лучше виден контраст прядей на шее, задних ногах и хвосте. При повороте каждой части тела тёплый фон шерсти и тёмные кончики по-разному ловят свет.",
+    "personality": "Сомали любит исследовать высокие полки и следить за перемещениями домашних. Может долго играть в поиск игрушки, особенно если человек участвует.\n\nСомали часто ищет обходной путь к игрушке и исследует, куда она исчезла. Устроившись на высокой поверхности, кошка может чередовать наблюдение с короткими визитами к знакомому человеку.",
+    "traits": "Энергичная, внимательная и игривая.",
+    "rarity": "Редкая",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Энергичная",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 61,
+      "social": 51,
+      "order": 68,
+      "courage": 51,
+      "dreamy": 58,
+      "cool": 89,
+      "foodie": 87,
+      "charisma": 57,
+      "curiosity": 95,
+      "adaptability": 80
+    },
+    "image": "/cats/somali.webp",
+    "imageIndex": 39,
+    "fact": "Somali — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Somali resembles a long-haired Abyssinian, with warm ticking that shimmers across its semi-long coat. Large ears and a foxlike plume of a tail complete the silhouette.\n\nCompared with the shorthaired Abyssinian, the Somali shows stronger feathering around the neck, hind legs, and tail. The warm ground color and dark tips catch the light differently as the cat turns.",
+    "personalityEn": "A Somali likes to explore high shelves and keep track of the household. Hunting for a toy can stay interesting for a long time, especially with a person involved.\n\nA Somali often takes a roundabout route to a toy and investigates where it disappeared. From a high perch, she may alternate between watching the room and paying a short visit to a familiar person.",
+    "tagsEn": [
+      "Energetic",
+      "Refined"
+    ]
+  },
+  {
+    "id": "sphynx",
+    "name": "Канадский сфинкс",
+    "nameEn": "Sphynx",
+    "latinName": "Sphynx",
+    "description": "У сфинкса большие уши, заметные складки на коже и плотное мускулистое тело. На коже бывает очень короткий пушок, который придаёт поверхности бархатистость.\n\nОтсутствие густой шерсти делает хорошо видимыми линии шеи, округлый живот и складки над глазами. На коже могут различаться участки пигмента, а бархатистый пушок легче заметить в боковом свете, чем на фотографии спереди.",
+    "personality": "Сфинкс часто ищет одновременно тепло и общество: плед рядом с человеком подходит идеально. Он легко переключается с бурной игры на тесный контакт.\n\nСфинкс нередко встречает человека у двери и следует за ним до самого тёплого места в комнате. Быстро переключается на совместное занятие и способен вернуться к прерванной игре, едва услышит знакомый шорох.",
+    "traits": "Очень общительная, активная и ласковая.",
+    "rarity": "Частая",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Очень общительная",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 31,
+      "social": 36,
+      "order": 79,
+      "courage": 60,
+      "dreamy": 30,
+      "cool": 25,
+      "foodie": 67,
+      "charisma": 41,
+      "curiosity": 90,
+      "adaptability": 90
+    },
+    "image": "/cats/sphynx.webp",
+    "imageIndex": 40,
+    "fact": "Sphynx — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Sphynx has large ears, visible skin folds, and a solid, muscular body. Fine down can give the skin a soft, velvety feel.\n\nThe lack of a full coat makes the line of the neck, rounded belly, and folds above the eyes easy to see. Pigmentation can vary across the skin, and soft down is easier to glimpse in side light than from straight on.",
+    "personalityEn": "A Sphynx often seeks warmth and company at the same time, making a blanket next to you an excellent spot. He readily switches from vigorous play to cuddling.\n\nA Sphynx may greet you at the door and follow you to the warmest patch in the room. He can shift quickly into a shared activity and return to an interrupted game at the sound of a familiar rustle.",
+    "tagsEn": [
+      "Highly sociable",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "tonkinese",
+    "name": "Тонкинская",
+    "nameEn": "Tonkinese",
+    "latinName": "Tonkinese",
+    "description": "Тонкинская кошка занимает промежуточное положение по сложению между бурмой и сиамской. Для окраса минк характерны плавное затемнение к пойнтам и глаза цвета морской волны.\n\nВ окрасе минк переход от мордочки к туловищу выглядит растянутым, без резкой границы. Короткая шерсть подчёркивает мускулатуру, хотя общий силуэт легче, чем у особенно коренастой кошки. Цвет глаз хорошо сравнивать при естественном освещении.",
+    "personality": "Тонкинез охотно следует за человеком и часто сам приглашает к игре. Он любит менять занятия и замечает, когда в доме появляется новый гость или предмет.\n\nТонкинез склонен быстро связывать шум или место с любимой игрой. Если в доме что-то переставили, часто приходит проверить новое расположение вещей, после чего возвращается к человеку за вниманием.",
+    "traits": "Общительная, умная и любознательная.",
+    "rarity": "Необычная",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Общительная",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 58,
+      "social": 45,
+      "order": 92,
+      "courage": 95,
+      "dreamy": 79,
+      "cool": 26,
+      "foodie": 39,
+      "charisma": 34,
+      "curiosity": 91,
+      "adaptability": 91
+    },
+    "image": "/cats/tonkinese.webp",
+    "imageIndex": 41,
+    "fact": "Tonkinese — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Tonkinese has a build between that of the Burmese and the Siamese. The mink pattern features gradually shaded points and characteristic aqua eyes.\n\nIn a mink coat, the color between the face and body is gently shaded. Short fur shows off the musculature while the overall outline remains moderately light. Daylight is useful for judging the eye color.",
+    "personalityEn": "A Tonkinese enjoys following people and often initiates play. He likes a change of activity and quickly notices a new guest or object in the house.\n\nA Tonkinese may quickly associate a sound or location with a favorite game. If furniture or toys move, he’s often there to check the new arrangement before coming back for attention.",
+    "tagsEn": [
+      "Sociable",
+      "Companion"
+    ]
+  },
+  {
+    "id": "turkish-angora",
+    "name": "Турецкая ангора",
+    "nameEn": "Turkish Angora",
+    "latinName": "Turkish Angora",
+    "description": "Турецкая ангора — лёгкая кошка с тонкой шелковистой шерстью, высокими ушами и пышным хвостом. Белый цвет особенно известен, хотя у породы бывают и другие окрасы.\n\nДлинные линии тела подчёркнуты тонкой шеей и хвостом, который часто выглядит особенно выразительно в движении. Белая шерсть добавляет контраста ушам и глазам, но типичный лёгкий силуэт хорошо заметен и при других окрасах.",
+    "personality": "Ангора любит занимать высокие места и быстро заинтересовывается движущимися предметами. Она часто выбирает любимого человека и следит за ним по дому.\n\nОна часто сама меняет высоту, с которой смотрит на дом, и охотно идёт за движущейся игрушкой. В общении выбирает короткие визиты и может настойчиво возвращаться к человеку, когда ей хочется продолжить занятие.",
+    "traits": "Активная, умная и уверенная.",
+    "rarity": "Редкая",
+    "habitat": "Активная среда",
+    "tags": [
+      "Активная",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 44,
+      "social": 94,
+      "order": 29,
+      "courage": 72,
+      "dreamy": 95,
+      "cool": 43,
+      "foodie": 80,
+      "charisma": 41,
+      "curiosity": 93,
+      "adaptability": 79
+    },
+    "image": "/cats/turkish-angora.webp",
+    "imageIndex": 42,
+    "fact": "Turkish Angora — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Turkish Angora is light on its feet, with fine silky fur, tall ears, and a plumed tail. White is the best-known color among the breed’s many varieties.\n\nA slim neck and a tail that looks especially expressive in motion emphasize the long body lines. White fur adds contrast around the ears and eyes, while the same light outline is easy to spot in other colors.",
+    "personalityEn": "An Angora likes high places and quickly spots anything moving. She often chooses a favorite person and follows their movements around the house.\n\nShe often changes vantage points as she watches the household and readily goes after a moving toy. Short visits are common, and she may return insistently when she wants a shared activity to continue.",
+    "tagsEn": [
+      "Active",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "turkish-van",
+    "name": "Турецкий ван",
+    "nameEn": "Turkish Van",
+    "latinName": "Turkish Van",
+    "description": "У турецкого вана белая полудлинная шерсть с цветными участками на голове и хвосте. Сочетание сильного тела и крупного пушистого хвоста выделяет его среди других белых кошек.\n\nХарактерный рисунок легче всего заметить, если смотреть со спины: почти белое туловище заканчивается окрашенным хвостом. У головы цвет часто расположен ближе к ушам, с белым промежутком на лбу. Массивная передняя часть при этом заметна даже под мягкой шерстью.",
+    "personality": "Ван обычно предпочитает участвовать в происходящем на своих условиях. Он с интересом исследует новые объекты, и некоторым ванам особенно любопытна движущаяся вода.\n\nВан может долго разглядывать движущийся объект, прежде чем подойти или попробовать его лапой. Когда обстановка незнакомая, предпочитает начать с самостоятельного обхода и лишь потом решает, идти ли к человеку.",
+    "traits": "Смелая, энергичная и самостоятельная.",
+    "rarity": "Частая",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Смелая",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 89,
+      "social": 92,
+      "order": 71,
+      "courage": 30,
+      "dreamy": 70,
+      "cool": 51,
+      "foodie": 56,
+      "charisma": 38,
+      "curiosity": 90,
+      "adaptability": 68
+    },
+    "image": "/cats/turkish-van.webp",
+    "imageIndex": 43,
+    "fact": "Turkish Van — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Turkish Van has semi-long white fur with colored patches on the head and tail. A strong body and a broad, bushy tail add to the distinctive look.\n\nFrom the back, the nearly white body and colored tail are especially distinctive. Head color often sits nearer the ears with a white break toward the forehead. The substantial forequarters show through the soft coat.",
+    "personalityEn": "A Van usually likes getting involved on his own terms. He’s curious about new objects, and some Vans take a particular interest in moving water.\n\nA Van may watch a moving object for a long time before approaching or tapping it with a paw. In unfamiliar surroundings he often makes an independent circuit before choosing whether to join a person.",
+    "tagsEn": [
+      "Bold",
+      "Refined"
+    ]
+  },
+  {
+    "id": "balinese",
+    "name": "Балинезийская",
+    "nameEn": "Balinese",
+    "latinName": "Balinese",
+    "description": "Балинез напоминает сиамскую кошку голубыми глазами, клиновидной мордочкой и пойнтами. Тонкая полудлинная шерсть прилегает к телу, а на хвосте образует плюмаж.\n\nХвост отличается по фактуре от шерсти на корпусе: он гораздо пышнее и хорошо читается в силуэте. Пойнты на маске и ушах сочетаются с вытянутой формой головы, а голубые глаза особенно заметны на тёмном фоне.",
+    "personality": "Балинез охотно обсуждает домашние события и ищет занятия рядом с семьёй. Игрушки, которые можно принести человеку для продолжения игры, подходят ему особенно хорошо.\n\nБалинез может реагировать на голос из соседней комнаты и прийти проверить, обращаются ли к нему. Хорошо вовлекается в совместный поиск, когда человек прячет игрушку ненадолго и оставляет кошке время её найти.",
+    "traits": "Общительная, умная и эмоциональная.",
+    "rarity": "Необычная",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Общительная",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 77,
+      "social": 44,
+      "order": 55,
+      "courage": 45,
+      "dreamy": 47,
+      "cool": 77,
+      "foodie": 28,
+      "charisma": 47,
+      "curiosity": 88,
+      "adaptability": 79
+    },
+    "image": "/cats/balinese.webp",
+    "imageIndex": 44,
+    "fact": "Balinese — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "Blue eyes, a wedge-shaped face, and dark points give the Balinese a Siamese look. Fine semi-long fur lies close along the body and forms a plume on the tail.\n\nThe tail is much fuller than the body coat and stands out in the outline. Points on the face and ears emphasize the wedge-shaped head, and the blue eyes show clearly against the dark mask.",
+    "personalityEn": "A Balinese likes a running conversation about household events. Games where she can bring a toy back to a person are especially appealing.\n\nA Balinese may hear a voice from the next room and come over to see whether you’re talking to her. Shared searches work well when you hide a toy and leave her the time to find it.",
+    "tagsEn": [
+      "Sociable",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "chausie",
+    "name": "Чаузи",
+    "nameEn": "Chausie",
+    "latinName": "Chausie",
+    "description": "У чаузи длинные ноги, высокий постав ушей и вытянутая шея. На некоторых окрасах короткая шерсть тикирована, подчёркивая природный облик, связанный с камышовым котом.\n\nПодтянутая линия живота и длинные конечности придают кошке высокий, сухой силуэт. Крупные уши помогают сразу заметить породу, а тикированная шерсть смягчает цветовые переходы на удлинённом корпусе.",
+    "personality": "Чаузи часто ищет занятия, где можно бежать, прыгать и менять маршрут. Быстро привыкает к внимательному игровому партнёру и ждёт новых задач.\n\nЧаузи часто исследует новый маршрут сразу несколькими способами, пользуясь низкими и высокими поверхностями. Ему быстро становится скучно, если действие всегда одинаково, а смену задания он встречает внимательным наблюдением.",
+    "traits": "Активная, смелая и любознательная.",
+    "rarity": "Редкая",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Активная",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 67,
+      "social": 77,
+      "order": 56,
+      "courage": 59,
+      "dreamy": 45,
+      "cool": 38,
+      "foodie": 73,
+      "charisma": 29,
+      "curiosity": 96,
+      "adaptability": 68
+    },
+    "image": "/cats/chausie.webp",
+    "imageIndex": 45,
+    "fact": "Chausie — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Chausie has long legs, tall ears, and an elongated neck. Some coat colors are ticked, emphasizing a natural look related to the breed’s jungle cat ancestry.\n\nLong limbs and a tucked-up abdomen create a tall, lean outline. Substantial ears make the breed immediately striking, while a ticked coat softens the color transitions on the elongated body.",
+    "personalityEn": "A Chausie seeks out games that involve running, jumping, and changing course. She bonds with an attentive play partner and keeps looking for what to try next.\n\nA Chausie often investigates a route in several ways, using both low and high surfaces. Repetitive play may lose its appeal quickly, while a changed task is likely to draw an attentive look.",
+    "tagsEn": [
+      "Active",
+      "Companion"
+    ]
+  },
+  {
+    "id": "lykoi",
+    "name": "Ликой",
+    "nameEn": "Lykoi",
+    "latinName": "Lykoi",
+    "description": "Разреженная шерсть окраса роан и почти голая зона вокруг глаз, носа и рта придают ликою «волчью» мордочку. Количество шерсти может меняться во время линьки.\n\nВолоски разного цвета дают эффект соли с перцем даже на небольшом участке шерсти. Открытая зона вокруг носа и глаз подчёркивает линии скул, а контраст между густыми и редкими участками лучше виден в боковом свете.",
+    "personality": "Ликой часто наблюдает за новой обстановкой издалека, прежде чем проявить интерес. Со знакомыми людьми он раскрепощается и увлекается играми в поиск и преследование.\n\nЛикой может остановиться и посмотреть на незнакомое, не подходя вплотную. Когда обстановка кажется привычной, ищет игру, где можно спрятаться, выждать и снова найти цель после её исчезновения.",
+    "traits": "Игривый, умный и преданный.",
+    "rarity": "Частая",
+    "habitat": "Активная среда",
+    "tags": [
+      "Игривый",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 85,
+      "social": 53,
+      "order": 50,
+      "courage": 83,
+      "dreamy": 69,
+      "cool": 64,
+      "foodie": 54,
+      "charisma": 53,
+      "curiosity": 89,
+      "adaptability": 67
+    },
+    "image": "/cats/lykoi.webp",
+    "imageIndex": 46,
+    "fact": "Lykoi — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "A sparse roan coat and nearly bare skin around the eyes, nose, and mouth give the Lykoi its wolfish face. Coat coverage can change during shedding.\n\nHairs of different colors create a salt-and-pepper effect even across a small patch. Exposed skin near the nose and eyes emphasizes the cheekbones. Side lighting makes the contrast between thicker and thinner areas easier to see.",
+    "personalityEn": "A Lykoi often watches a new situation from a distance first. Around familiar people he relaxes and gets caught up in searching and stalking games.\n\nA Lykoi may stop to watch something unfamiliar without getting close. Once the room feels familiar, he may enjoy a game that lets him hide, wait, and locate a target after it disappears.",
+    "tagsEn": [
+      "Playful",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "peterbald",
+    "name": "Петерболд",
+    "nameEn": "Peterbald",
+    "latinName": "Peterbald",
+    "description": "Петерболд — стройная кошка с длинной клиновидной мордочкой, высокими лапами и крупными ушами. Покров варьируется от голой кожи до короткого велюра или более ощутимой шерсти.\n\nТонкие лапы, длинный хвост и вытянутая мордочка хорошо видны даже в расслабленной позе. Из-за короткого или отсутствующего покрова лицо и плечи выглядят очень графично. Фактуру кожи и короткие волоски проще рассмотреть при равномерном освещении.",
+    "personality": "Он тянется к тёплым местам и охотно устраивается около человека. Ему подходит дом, где есть регулярное внимание и место для подвижных игр.\n\nПетерболд нередко исследует новое место вместе с человеком, чередуя короткие обходы и возвращения. После подвижной игры может сразу переключиться на поиск тёплого места, где удобно остаться рядом.",
+    "traits": "Ласковая, общительная и активная.",
+    "rarity": "Необычная",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Ласковая",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 28,
+      "social": 49,
+      "order": 76,
+      "courage": 67,
+      "dreamy": 60,
+      "cool": 33,
+      "foodie": 60,
+      "charisma": 69,
+      "curiosity": 86,
+      "adaptability": 87
+    },
+    "image": "/cats/peterbald.webp",
+    "imageIndex": 47,
+    "fact": "Peterbald — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Peterbald is slender and long-legged, with a wedge-shaped face and large ears. The coat can range from bare skin to fine velour or more noticeable hair.\n\nFine legs, a long tail, and an elongated muzzle are visible even when the cat is relaxed. With little or no coat to soften the lines, the face and shoulders have a particularly graphic look.",
+    "personalityEn": "A Peterbald gravitates toward warm places and happily settles near a person. Regular attention and room for active play fit him well.\n\nA Peterbald may explore a room together with a person, making short circuits and then returning. After active play he can switch straight to finding a warm spot nearby.",
+    "tagsEn": [
+      "Affectionate",
+      "Refined"
+    ]
+  },
+  {
+    "id": "pixiebob",
+    "name": "Пиксибоб",
+    "nameEn": "Pixiebob",
+    "latinName": "Pixiebob",
+    "description": "Пиксибоб выглядит крепко и немного напоминает рысь благодаря пятнистому табби, широким скулам и короткому хвосту. На концах ушей могут быть небольшие кисточки.\n\nКороткий хвост лучше заметен в профиль, а на мордочке внимание привлекают широкий нос, полные подушечки усов и пятнистая шерсть на скулах. Коренастый силуэт хорошо читается, когда кошка стоит на широких лапах.",
+    "personality": "Часто следует за знакомым человеком по комнатам и внимательно наблюдает за его делами. Ему нравится совместно исследовать дом и возвращаться к знакомым играм.\n\nПиксибоб может выдерживать паузу в игре, наблюдая, что сделает человек, и возвращаться к ней по знакомому сигналу. После обхода комнаты часто останавливается в том месте, где оказываются его близкие.",
+    "traits": "Преданная, смелая и уравновешенная.",
+    "rarity": "Редкая",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Преданная",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 90,
+      "social": 76,
+      "order": 93,
+      "courage": 67,
+      "dreamy": 28,
+      "cool": 39,
+      "foodie": 58,
+      "charisma": 47,
+      "curiosity": 77,
+      "adaptability": 79
+    },
+    "image": "/cats/pixiebob.webp",
+    "imageIndex": 48,
+    "fact": "Pixiebob — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "A sturdy frame, spotted tabby coat, broad cheekbones, and short tail give the Pixiebob a bobcat-like look. Small tufts sometimes accent the ear tips.\n\nA short tail is easiest to see in profile. A broad nose, full whisker pads, and cheek markings draw attention to the face, while wide-set paws bring out the sturdy build.",
+    "personalityEn": "A Pixiebob often follows a familiar person from room to room. Exploring together and revisiting familiar games are reliable favorites.\n\nA Pixiebob may pause in a game to see what the person does and pick it up again at a familiar cue. After looking around a room, he often stops wherever his people end up.",
+    "tagsEn": [
+      "Loyal",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "selkirk-straight",
+    "name": "Селкирк-страйт",
+    "nameEn": "Selkirk Straight",
+    "latinName": "Selkirk Straight",
+    "description": "У прямоошёрстного селкирка круглые щёки, плотное тело и мягкая объёмная шерсть. Она лежит прямо, сохраняя общий плюшевый силуэт селкирка.\n\nПрямая шерсть может казаться пушистой и приподнятой из-за плотности покрова. Уши хорошо видны на фоне округлой головы, а по линии спины шерсть лежит ровнее, чем у кудрявого селкирка.",
+    "personality": "Он часто выбирает спокойное место рядом с семьёй и терпеливо относится к обычной домашней суете. Включается в игру, когда игрушка движется у него на виду.\n\nЧасто занимается своим делом рядом с человеком и постепенно начинает обращать внимание на предлагаемую игру. Со временем запоминает, что бывает в определённой комнате, и сама приходит посмотреть, когда слышит знакомые звуки.",
+    "traits": "Терпеливая, ласковая и адаптивная.",
+    "rarity": "Частая",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Терпеливая",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 58,
+      "social": 78,
+      "order": 82,
+      "courage": 80,
+      "dreamy": 69,
+      "cool": 65,
+      "foodie": 80,
+      "charisma": 90,
+      "curiosity": 66,
+      "adaptability": 85
+    },
+    "image": "/cats/selkirk-straight.webp",
+    "imageIndex": 49,
+    "fact": "Selkirk Straight — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "Round cheeks, a solid build, and a soft, full coat define the straight-coated Selkirk. The hair lies straight while keeping the Selkirk’s plush outline.\n\nThe straight hair can look fluffy or stand out because the coat is dense. Rounded outlines frame the ears, with a smoother line across the back than on a curly Selkirk.",
+    "personalityEn": "He often chooses a quiet spot near the family and takes everyday bustle in stride. A toy moving within sight can draw him into play.\n\nShe often goes about her own business near a person, then gradually takes notice of a game. Familiar sounds from another room can send her there to see what usually happens next.",
+    "tagsEn": [
+      "Patient",
+      "Companion"
+    ]
+  },
+  {
+    "id": "thai",
+    "name": "Тайская",
+    "nameEn": "Thai",
+    "latinName": "Thai",
+    "description": "Тайская кошка сохраняет традиционный до экстремально вытянутого типа сиамский облик: округлая голова, крепкое сложение, голубые глаза и контрастный колор-пойнт.\n\nМягко округлённые линии головы и плотный корпус заметны рядом с длинными линиями современного сиамского типа. Тёмная маска и голубые глаза создают знакомый контраст, но форма щёк остаётся проще всего различимой в профиль и в три четверти.",
+    "personality": "Она любит беседовать, вместе играть и подолгу находиться в одной комнате с близкими. Часто сама определяет, когда пора начать общение.\n\nТайская кошка нередко откликается голосом на входящих и первая приходит, когда начинают разговаривать. Благодаря любопытству она легко отвлекается на новый предмет и так же быстро возвращается к знакомому совместному занятию.",
+    "traits": "Социальная, разговорчивая и преданная.",
+    "rarity": "Необычная",
+    "habitat": "Активная среда",
+    "tags": [
+      "Социальная",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 89,
+      "social": 57,
+      "order": 30,
+      "courage": 80,
+      "dreamy": 25,
+      "cool": 91,
+      "foodie": 93,
+      "charisma": 50,
+      "curiosity": 88,
+      "adaptability": 82
+    },
+    "image": "/cats/thai.webp",
+    "imageIndex": 50,
+    "fact": "Thai — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Thai preserves the traditional Siamese look, with a rounded head, sturdy build, blue eyes, and contrasting points.\n\nThe rounded head and sturdy body contrast with the longer lines of modern Siamese type. The dark mask and blue eyes look familiar, but the cheek shape is clearest in profile or three-quarter view.",
+    "personalityEn": "A Thai likes conversation, shared games, and simply spending time in the same room as her people. She often decides for herself when it’s time for a visit.\n\nA Thai may answer someone coming in and soon join the conversation. A new object can temporarily catch her interest, and familiar shared activities are just as good at drawing her back.",
+    "tagsEn": [
+      "Sociable",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "toyger",
+    "name": "Тойгер",
+    "nameEn": "Toyger",
+    "latinName": "Toyger",
+    "description": "Тойгера отличают широкие тёмные вертикальные полосы на тёплом рыжем фоне. Мускулистый корпус, длинный хвост и округлые уши усиливают сходство с миниатюрным тигром.\n\nПолосы образуют ломаные и изогнутые линии вдоль корпуса, а на мордочке складываются в более компактный рисунок. С тёплым оранжевым фоном сочетается тёмная обводка, которая особенно отчётлива на крупном портрете.",
+    "personality": "Он часто интересуется игрой, которую можно повторить и усложнить. Тойгер охотно занимается рядом с человеком и может запомнить, где лежат любимые игрушки.\n\nТойгеру подходят занятия с понятной целью, которую можно каждый раз немного перемещать. Он может сам прийти к месту, где раньше начиналась игра, и дождаться человека, прежде чем продолжить поиски.",
+    "traits": "Активная, дружелюбная и умная.",
+    "rarity": "Редкая",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Активная",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 80,
+      "social": 33,
+      "order": 67,
+      "courage": 65,
+      "dreamy": 40,
+      "cool": 63,
+      "foodie": 89,
+      "charisma": 64,
+      "curiosity": 89,
+      "adaptability": 79
+    },
+    "image": "/cats/toyger.webp",
+    "imageIndex": 51,
+    "fact": "Toyger — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "Bold dark vertical stripes mark the Toyger’s warm orange coat. A muscular body, long tail, and rounded ears strengthen the miniature-tiger impression.\n\nThe stripes form broken and curved lines along the body and tighten into a closer pattern on the face. The warm orange ground and dark markings show particularly clearly in a close portrait.",
+    "personalityEn": "A Toyger often enjoys games that can be repeated and made more challenging. He likes doing things alongside people and may remember exactly where the favorite toys are kept.\n\nA Toyger enjoys tasks with a clear target whose location changes a little each time. He may go to the place a game usually begins and wait for someone before continuing the search.",
+    "tagsEn": [
+      "Active",
+      "Refined"
+    ]
+  },
+  {
+    "id": "ukrainian-levkoy",
+    "name": "Украинский левкой",
+    "nameEn": "Ukrainian Levkoy",
+    "latinName": "Ukrainian Levkoy",
+    "description": "У украинского левкоя угловатая мордочка, почти голая кожа и уши с изгибом вперёд. Длинные лапы и заметные складки шеи придают его силуэту выразительность.\n\nВ профиль заметно, как обтекаемая линия черепа сменяется более угловатой зоной скул и подбородка. Изгиб ушей и складки вокруг шеи видны сразу, особенно когда кошка держит голову высоко.",
+    "personality": "Левкой обычно ищет тихое общение и тёплое место рядом. Он проявляет любопытство к гостям, когда может подойти самостоятельно и постепенно освоиться.\n\nЛевкой часто выбирает место рядом с человеком, откуда можно осмотреть комнату. Новых собеседников предпочитает изучать после короткой паузы и может долго сидеть около них, если ему дают спокойно подойти.",
+    "traits": "Ласковая, умная и уравновешенная.",
+    "rarity": "Частая",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Ласковая",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 77,
+      "social": 66,
+      "order": 76,
+      "courage": 62,
+      "dreamy": 95,
+      "cool": 41,
+      "foodie": 49,
+      "charisma": 78,
+      "curiosity": 79,
+      "adaptability": 75
+    },
+    "image": "/cats/ukrainian-levkoy.webp",
+    "imageIndex": 52,
+    "fact": "Ukrainian Levkoy — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Ukrainian Levkoy has an angular face, nearly hairless skin, and ears that bend forward. Long legs and visible neck folds give it an expressive outline.\n\nIn profile, the smooth line of the skull gives way to more angular cheekbones and chin. Folded ears and neck creases are especially visible when the cat holds her head high.",
+    "personalityEn": "A Levkoy enjoys quiet company and a warm place to settle nearby. She can be curious about visitors when she’s free to approach at her own pace.\n\nA Levkoy may settle next to someone in a spot that lets her see the room. A short pause to study a newcomer can make it easier for her to approach and then stay nearby.",
+    "tagsEn": [
+      "Affectionate",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "american-bobtail",
+    "name": "Американский бобтейл",
+    "nameEn": "American Bobtail",
+    "latinName": "American Bobtail",
+    "description": "Американский бобтейл — крепкая кошка с коротким хвостом и густой слегка взъерошенной шерстью. У разных животных хвост бывает прямым, загнутым или немного узловатым.\n\nШерсть создаёт более свободную, грубоватую линию вокруг шеи и бёдер. Широкая голова и крепкие лапы подчёркивают силуэт, а короткий хвост лучше всего виден, если смотреть чуть сбоку.",
+    "personality": "Он охотно вовлекается в домашние дела и с удовольствием приносит игрушки. Любит находиться рядом с семьёй, успевая при этом исследовать всё самостоятельно.\n\nЧасто реагирует на перемену домашней обстановки коротким обходом и вскоре возвращается к людям. Хорошо откликается на игру, в которой можно догнать предмет, отнести его на выбранное место и попробовать ещё раз.",
+    "traits": "Игривый, адаптивный и преданный.",
+    "rarity": "Необычная",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Игривый",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 73,
+      "social": 47,
+      "order": 63,
+      "courage": 76,
+      "dreamy": 95,
+      "cool": 25,
+      "foodie": 63,
+      "charisma": 61,
+      "curiosity": 85,
+      "adaptability": 90
+    },
+    "image": "/cats/american-bobtail.webp",
+    "imageIndex": 53,
+    "fact": "American Bobtail — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The American Bobtail is sturdy, with a short tail and a dense, slightly shaggy coat. The tail can be straight, curved, or a little kinked.\n\nShaggy fur creates a loose outline around the neck and thighs. A broad head and strong paws add to the effect, while the short tail is clearest from a slight angle.",
+    "personalityEn": "An American Bobtail likes to get involved in household activity and may readily fetch a toy. He wants family nearby and still makes time to investigate things on his own.\n\nA Bobtail may respond to a change in the house with a brief inspection and then return to the family. He often enjoys a game that lets him chase an object, carry it somewhere, and start again.",
+    "tagsEn": [
+      "Playful",
+      "Companion"
+    ]
+  },
+  {
+    "id": "australian-mist",
+    "name": "Австралийский мист",
+    "nameEn": "Australian Mist",
+    "latinName": "Australian Mist",
+    "description": "У австралийского миста мягкий пятнистый или мраморный рисунок на короткой шерсти. Тикинг рассеивает контраст, создавая лёгкую дымку поверх узора.\n\nГраницы пятен могут быть мягкими, поэтому на расстоянии шерсть кажется спокойного ровного тона. Вблизи становятся видны и рисунок на боках, и более тонкие линии вокруг мордочки. У разных животных контраст может заметно меняться.",
+    "personality": "Он часто спокойно приспосабливается к семейной обстановке и любит игру в компании. Отдохнуть предпочитает там, где слышит привычные голоса.\n\nАвстралийский мист часто спокойно наблюдает за обычной семейной суетой и присоединяется по собственному желанию. Может оставаться в той же комнате, пока люди заняты, а затем сам напомнить о себе коротким визитом.",
+    "traits": "Спокойная, общительная и ласковая.",
+    "rarity": "Редкая",
+    "habitat": "Активная среда",
+    "tags": [
+      "Спокойная",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 51,
+      "social": 80,
+      "order": 66,
+      "courage": 84,
+      "dreamy": 81,
+      "cool": 81,
+      "foodie": 52,
+      "charisma": 90,
+      "curiosity": 75,
+      "adaptability": 94
+    },
+    "image": "/cats/australian-mist.webp",
+    "imageIndex": 54,
+    "fact": "Australian Mist — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Australian Mist has soft spotted or marbled markings on a short coat. Ticking diffuses the contrast and creates the impression of a haze over the pattern.\n\nSoft edges on the spots can make the coat look even from a distance. Up close, the body pattern and finer marks on the face become easier to distinguish. Contrast varies between individuals.",
+    "personalityEn": "An Australian Mist often settles into a family home easily and enjoys playing with company. A place within earshot of familiar voices makes a good rest spot.\n\nAn Australian Mist often watches everyday bustle calmly and joins in when she feels like it. She may stay in the same room while people are busy and then make a short visit to get their attention.",
+    "tagsEn": [
+      "Calm",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "brazilian-shorthair",
+    "name": "Бразильская короткошёрстная",
+    "nameEn": "Brazilian Shorthair",
+    "latinName": "Brazilian Shorthair",
+    "description": "Бразильская короткошёрстная — стройная кошка с длинным гибким корпусом и гладкой шерстью. Крупные глаза и уши подчёркивают её внимательное выражение.\n\nВнешность хорошо читается в движении: узкий гибкий корпус и высоко сидящая голова обозначают направление взгляда и шага. Короткий покров не скрывает пропорций, а контрастный окрас, как на нашей иллюстрации, подчёркивает линии лап и плеч.",
+    "personality": "Она нередко быстро знакомится с помещением и его обитателями. Подвижные игрушки и поиск спрятанных предметов хорошо поддерживают её интерес.\n\nЧасто начинает знакомство с комнатой с проверки проходов и низких укрытий. После короткой вылазки может вернуться к человеку, а шуршащая игрушка легко запускает ещё один круг исследования.",
+    "traits": "Любознательная, активная и адаптивная.",
+    "rarity": "Частая",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Любознательная",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 85,
+      "social": 96,
+      "order": 35,
+      "courage": 61,
+      "dreamy": 90,
+      "cool": 67,
+      "foodie": 36,
+      "charisma": 55,
+      "curiosity": 88,
+      "adaptability": 87
+    },
+    "image": "/cats/brazilian-shorthair.webp",
+    "imageIndex": 55,
+    "fact": "Brazilian Shorthair — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Brazilian Shorthair is lean, with a long flexible body and a sleek coat. Large eyes and ears give the face an attentive expression.\n\nThe outline is especially clear in motion, with a slim flexible body and the head held alert. Short fur leaves the proportions visible. A contrasting coat like the one in our illustration emphasizes the legs and shoulders.",
+    "personalityEn": "A Brazilian Shorthair often gets acquainted with a new room and its occupants quickly. Moving toys and games built around hidden objects hold her interest.\n\nShe often starts exploring by checking doorways and low hiding places. A quick circuit may end beside a person, with a rustling toy enough to prompt another round.",
+    "tagsEn": [
+      "Curious",
+      "Refined"
+    ]
+  },
+  {
+    "id": "burmese-european",
+    "name": "Европейская бурма",
+    "nameEn": "European Burmese",
+    "latinName": "European Burmese",
+    "description": "У европейской бурмы короткая блестящая шерсть, стройное мускулистое тело и мягко сужающийся контур головы. Помимо коричневого окраса встречаются, например, красный, кремовый и черепаховый.\n\nГолова слегка сужается к мордочке, а короткая шерсть оставляет хорошо заметной линию плеч. Более тёплые тона покрова подчёркивают янтарные глаза, не меняя узнаваемых пропорций корпуса.",
+    "personality": "Она любит быть в курсе того, что делает семья, и нередко отвечает голосом. После совместной игры охотно устраивается рядом и наблюдает за людьми.\n\nЕвропейская бурма может встречать человека в коридоре, идти рядом и негромко отвечать на обращение. В совместной игре ей нравится, когда происходящее меняется: игрушка исчезает из поля зрения и появляется с другой стороны.",
+    "traits": "Социальная, нежная и игривая.",
+    "rarity": "Необычная",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Социальная",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 64,
+      "social": 53,
+      "order": 50,
+      "courage": 43,
+      "dreamy": 28,
+      "cool": 30,
+      "foodie": 56,
+      "charisma": 85,
+      "curiosity": 85,
+      "adaptability": 88
+    },
+    "image": "/cats/burmese-european.webp",
+    "imageIndex": 56,
+    "fact": "European Burmese — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The European Burmese has a glossy short coat, a lean muscular body, and a gently tapering head. Alongside brown, the breed can come in red, cream, and tortoiseshell.\n\nThe head tapers gently toward the muzzle and the short coat shows the line of the shoulders. Warmer coat shades bring out the amber eyes without changing the recognizable body proportions.",
+    "personalityEn": "She likes to keep up with what the family is doing and often answers with her voice. After playing together she’ll happily settle nearby and watch.\n\nA European Burmese may meet someone in the hall, follow alongside, and answer quietly when spoken to. A change of direction, such as a toy disappearing and coming out elsewhere, can make a shared game last longer.",
+    "tagsEn": [
+      "Sociable",
+      "Homebody"
+    ]
+  },
+  {
+    "id": "ceylon",
+    "name": "Цейлонская",
+    "nameEn": "Ceylon",
+    "latinName": "Ceylon",
+    "description": "У цейлонской кошки тонкая короткая шерсть с тикингом, а на лбу и лапах могут быть полосы и характерные отметины. Хорошо очерченные глаза и большие уши придают мордочке живое выражение.\n\nУ тикированной шерсти мягкие границы оттенков на боках, а более тёмные линии на лбу и конечностях задают контраст. На портрете особенно заметно, как выражение меняется, когда кошка поворачивает уши к источнику звука.",
+    "personality": "Цейлонская кошка охотно исследует знакомые места в новом порядке. Ей нравятся короткие игры в погоню и время рядом с человеком после игры.\n\nЦейлонская кошка может возвращаться к одной игрушке несколько раз, но каждый раз подходить к ней с нового места. В доме часто успевает и самостоятельно обследовать знакомый угол, и на несколько минут присоединиться к человеку.",
+    "traits": "Активная, ласковая и наблюдательная.",
+    "rarity": "Редкая",
+    "habitat": "Домашний уют",
+    "tags": [
+      "Активная",
+      "компаньон"
+    ],
+    "profile": {
+      "energy": 82,
+      "social": 83,
+      "order": 90,
+      "courage": 49,
+      "dreamy": 74,
+      "cool": 88,
+      "foodie": 76,
+      "charisma": 56,
+      "curiosity": 87,
+      "adaptability": 73
+    },
+    "image": "/cats/ceylon.webp",
+    "imageIndex": 57,
+    "fact": "Ceylon — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Ceylon cat has fine, short ticked fur, with stripes or distinctive markings on the forehead and legs. Well-defined eyes and large ears give her an alert expression.\n\nTicked fur shades softly along the sides, with darker lines on the forehead and limbs providing contrast. A portrait catches the way the expression shifts when the cat turns her ears toward a sound.",
+    "personalityEn": "A Ceylon cat likes exploring familiar places by a new route. Short games of chase and time close to a person afterwards suit her well.\n\nA Ceylon cat may go back to one toy several times, approaching it from a different place each time. Independent exploration can alternate with short visits to a person.",
+    "tagsEn": [
+      "Active",
+      "Companion"
+    ]
+  },
+  {
+    "id": "donskoy",
+    "name": "Донской сфинкс",
+    "nameEn": "Donskoy",
+    "latinName": "Donskoy",
+    "description": "Донской сфинкс — мускулистая кошка с высокими ушами и характерными складками на голове, шее и туловище. Кожа бывает почти гладкой или покрытой редким, коротким волосом.\n\nБез густой шерсти особенно заметны контуры плеч, пальцев и складок на лбу. Свет меняет видимый тон кожи и помогает разглядеть, где остаётся мелкий пушок, а где поверхность почти гладкая.",
+    "personality": "Дончак часто сам знакомится с гостями и устраивается там, где теплее и больше общения. Он с удовольствием играет, если человек регулярно составляет ему компанию.\n\nДончак часто задерживается там, где больше движения и разговоров, а затем переходит к следующему занятому человеку. Регулярные короткие игры с возможностью вернуться в тепло удобны ему в домашнем распорядке.",
+    "traits": "Общительная, умная и ласковая.",
+    "rarity": "Частая",
+    "habitat": "Активная среда",
+    "tags": [
+      "Общительная",
+      "исследователь"
+    ],
+    "profile": {
+      "energy": 25,
+      "social": 38,
+      "order": 79,
+      "courage": 53,
+      "dreamy": 47,
+      "cool": 91,
+      "foodie": 84,
+      "charisma": 31,
+      "curiosity": 84,
+      "adaptability": 87
+    },
+    "image": "/cats/donskoy.webp",
+    "imageIndex": 58,
+    "fact": "Donskoy — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Donskoy is muscular, with tall ears and pronounced folds on its head, neck, and body. Skin can be nearly smooth or carry a sparse, short coat.\n\nWithout a dense coat it’s easy to see the outlines of the shoulders, toes, and forehead folds. Light changes how the skin color reads and makes fine down easier to distinguish from smoother areas.",
+    "personalityEn": "A Donskoy often introduces himself to visitors and settles where it’s warm and there’s company. He enjoys regular play with someone who joins in.\n\nA Donskoy often stays where there’s movement and conversation, then moves along to the next person doing something. Short games with a chance to return to a warm place fit readily into his home routine.",
+    "tagsEn": [
+      "Sociable",
+      "Explorer"
+    ]
+  },
+  {
+    "id": "german-rex",
+    "name": "Немецкий рекс",
+    "nameEn": "German Rex",
+    "latinName": "German Rex",
+    "description": "Немецкий рекс отличается мягкой волнистой шерстью с плюшевой фактурой. Округлые щёки и слегка изогнутые усы подчёркивают мягкие линии мордочки.\n\nШерсть образует рисунок близко к телу, особенно заметный на плечах и вдоль спины. Мягкое впечатление усиливают короткие завитки усов и округлые щёки, а в боковом свете легче рассмотреть рельеф волн.",
+    "personality": "Он обычно легко включается в домашние игры, а затем ищет привычный уголок. С удовольствием повторяет любимые сценарии, если человек поддерживает интерес.\n\nЛёгкая смена направления или звук игрушки часто возвращают его внимание к знакомой игре. Он может продолжать следить за ней с лежанки и присоединиться сам, когда рядом спокойно.",
+    "traits": "Активная, дружелюбная и умная.",
+    "rarity": "Необычная",
+    "habitat": "Тихое пространство",
+    "tags": [
+      "Активная",
+      "эстет"
+    ],
+    "profile": {
+      "energy": 56,
+      "social": 40,
+      "order": 83,
+      "courage": 42,
+      "dreamy": 84,
+      "cool": 92,
+      "foodie": 65,
+      "charisma": 81,
+      "curiosity": 80,
+      "adaptability": 83
+    },
+    "image": "/cats/german-rex.webp",
+    "imageIndex": 59,
+    "fact": "German Rex — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The German Rex has soft, wavy fur with a plush texture. Round cheeks and gently curved whiskers accent the soft lines of the face.\n\nWaves lie close to the body and show most clearly over the shoulders and along the back. Short curling whiskers and rounded cheeks soften the face, with side lighting bringing out the texture.",
+    "personalityEn": "A German Rex readily joins a household game and then returns to a favorite spot. He’ll happily revisit favorite games as long as someone keeps them engaging.\n\nA small change of direction or the sound of a toy can renew his interest in a familiar game. He may watch from a resting spot and join on his own once the room is quiet.",
+    "tagsEn": [
+      "Active",
+      "Refined"
+    ]
+  },
+  {
+    "id": "khao-manee",
+    "name": "Као-мани",
+    "nameEn": "Khao Manee",
+    "latinName": "Khao Manee",
+    "description": "Као-мани — белая короткошёрстная кошка с крупными выразительными глазами. Особенно известны разноглазые представители, хотя оба глаза также могут быть одного цвета.\n\nСветлая короткая шерсть делает цвет радужки главным акцентом мордочки. Даже при одинаковом цвете обоих глаз кошку отличает сочетание белого покрова, высоких ушей и внимательного, собранного выражения. На нашей иллюстрации глаза разных цветов.",
+    "personality": "Као-мани часто сам подходит посмотреть, кто пришёл, и любит общаться с теми, кто откликается. В активной игре ему хорошо подходят игрушки, которые можно преследовать по дому.\n\nКао-мани нередко приходит на звук открывающейся двери и подходит рассмотреть, что принёс человек. Активную игру может сменить коротким отдыхом рядом, а затем вернуться со знакомой игрушкой или снова отправиться на её поиски.",
+    "traits": "Общительная, умная и уверенная.",
+    "rarity": "Редкая",
+    "habitat": "Любое пространство",
+    "tags": [
+      "Общительная",
+      "домосед"
+    ],
+    "profile": {
+      "energy": 89,
+      "social": 79,
+      "order": 95,
+      "courage": 82,
+      "dreamy": 45,
+      "cool": 85,
+      "foodie": 82,
+      "charisma": 58,
+      "curiosity": 91,
+      "adaptability": 86
+    },
+    "image": "/cats/khao-manee.webp",
+    "imageIndex": 60,
+    "fact": "Khao Manee — узнаваемая порода со своими особенностями внешности и темперамента. Индивидуальный характер каждой кошки зависит не только от породы, но и от опыта, среды и общения.",
+    "descriptionEn": "The Khao Manee is a white shorthair with large, expressive eyes. Odd-eyed cats are especially well known, though both eyes can also be the same color.\n\nThe short white coat makes iris color the focus of the face. Even when both eyes match, high ears and an alert expression combine with the white outline to give a distinctive look. Our illustration shows two different eye colors.",
+    "personalityEn": "A Khao Manee often comes over to see who has arrived and enjoys people who respond to him. Toys he can chase around the house make good active games.\n\nA Khao Manee may come at the sound of an opening door to see what someone has brought in. Active play can give way to a short rest nearby before he brings back a familiar toy or goes looking for it again.",
+    "tagsEn": [
+      "Sociable",
+      "Homebody"
+    ]
+  }
+]

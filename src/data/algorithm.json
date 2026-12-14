@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "dimensions": [
+    "energy",
+    "social",
+    "order",
+    "courage",
+    "dreamy",
+    "cool",
+    "foodie",
+    "charisma",
+    "curiosity",
+    "adaptability"
+  ],
+  "distance": "euclidean",
+  "tieBreak": "breed id ascending",
+  "description": "Оценки по десяти чертам нормализуются к шкале от 0 до 100. Сопоставление учитывает расстояние между профилем ответов и профилями пород по всем десяти измерениям.",
+  "descriptionEn": "Ten trait scores are normalized to a 0–100 scale. The match uses the distance between the answer profile and each breed profile across all ten traits."
+}
